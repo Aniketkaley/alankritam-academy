@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cloud Infrastructure, DevOps &amp; Network Automation | Alankritam Academy</title>
+  <meta name="description" content="10-week hands-on track covering AWS/Azure Cloud Infrastructure, Docker, Kubernetes, CI/CD pipelines, Terraform IaC, and Python/Ansible Network Automation.">
+  <link rel="canonical" href="https://academy.alankritaminfotech.in/courses/cloud-devops-automation/">
+  <link rel="icon" type="image/png" href="/assets/logo_icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css?v=20261222">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Course",
+    "name": "Cloud Infrastructure, DevOps & Network Automation",
+    "description": "A 10-week practical course bridging AWS/Azure cloud networking, Docker & Kubernetes, CI/CD pipelines, Terraform IaC, and Ansible/Python network automation.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Alankritam Academy (Alankritam Infotech Private Limited)",
+      "url": "https://academy.alankritaminfotech.in/"
+    },
+    "educationalLevel": "Intermediate",
+    "timeRequired": "P10W",
+    "inLanguage": "en"
+  }
+  </script>
+</head>
+<body>
+  <canvas id="bg-canvas"></canvas>
+  <div class="ambient-orb ambient-orb-1"></div>
+  <div class="ambient-orb ambient-orb-2"></div>
+  <div class="ambient-orb ambient-orb-3"></div>
+
+  <div class="academy-utility-bar">
+    <div class="container utility-container">
+      <div class="utility-left">
+        <span class="academy-badge-pill">Alankritam Academy</span>
+        <span class="utility-item">Practical IT, Cloud &amp; Security Training</span>
+      </div>
+      <a href="https://www.alankritaminfotech.in/" class="academy-back-link">← Back to Alankritam Enterprise</a>
+    </div>
+  </div>
+
+  <nav class="navbar academy-navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="/" class="brand-logo">
+        <div class="logo-icon-wrapper"><img src="/assets/logo_icon.png" alt="Alankritam Academy" class="brand-logo-img"></div>
+        <div class="brand-text"><span class="brand-name">ALANKRITAM</span><span class="brand-tagline">TRAINING ACADEMY</span></div>
+      </a>
+      <ul class="nav-menu" id="navMenu">
+        <li class="nav-item"><a href="/" class="nav-link active">Training Cohorts</a></li>
+        <li class="nav-item"><a href="/mentor/" class="nav-link">Lead Mentor</a></li>
+        <li class="nav-item nav-mobile-cta"><a href="/enroll/?track=cloud-devops" class="btn btn-primary">Enroll in Cohort</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="themeToggle" class="theme-toggle-btn" aria-label="Switch between dark and light theme" title="Switch theme">
+          <svg id="themeIconDark" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg id="themeIconLight" style="display:none;" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <a href="/enroll/?track=cloud-devops" class="btn btn-primary btn-sm"><span>Enroll in Track</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navMenu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container" style="padding-top:1.5rem">
+    <div class="breadcrumb">
+      <a href="/">Academy</a><span class="breadcrumb-sep">/</span>
+      <a href="/courses/">Courses</a><span class="breadcrumb-sep">/</span>
+      <span class="breadcrumb-current">Cloud, DevOps &amp; Network Automation</span>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <section class="module-hero-page">
+    <div class="container">
+      <div class="module-hero-grid">
+        <div>
+          <div class="pill-badge"><span class="indicator-dot"></span><span>TRACK 03 &bull; CLOUD, DEVOPS &amp; NETDEVOPS</span></div>
+          <h1 style="font-size:2.6rem;font-weight:800;letter-spacing:-1px;margin-bottom:1rem">Cloud Infrastructure, DevOps &amp; <span class="gradient-text">Network Automation</span></h1>
+          <p class="lead-text">Move from manual CLI changes to repeatable, version-controlled infrastructure. Learn AWS/Azure cloud networking, Docker, Kubernetes, CI/CD pipelines, Terraform IaC, and Python/Ansible automation for networks and servers.</p>
+          <div style="display:flex;gap:1rem;flex-wrap:wrap;margin-top:1.5rem">
+            <a href="/enroll/?track=cloud-devops" class="btn btn-primary">Apply for This Track →</a>
+            <a href="#curriculum" class="btn btn-secondary">Explore Syllabus ↓</a>
+          </div>
+          <div class="track-meta-bar">
+            <div class="track-meta-item"><span class="track-meta-label">Duration</span><span class="track-meta-val">10 Weeks (8 Deep Domains)</span></div>
+            <div class="track-meta-item"><span class="track-meta-label">Skill Level</span><span class="track-meta-val">Intermediate</span></div>
+            <div class="track-meta-item"><span class="track-meta-label">Prerequisites</span><span class="track-meta-val">Basic Linux &amp; Networking</span></div>
+            <div class="track-meta-item"><span class="track-meta-label">Format</span><span class="track-meta-val">Cohort, Self-Paced, Corporate</span></div>
+          </div>
+        </div>
+        <div class="module-objectives-card">
+          <h4>What You Will Be Able To Do</h4>
+          <ul class="objectives-list">
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Architect secure AWS/Azure VPC/VNet layouts with IAM least-privilege access</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Containerize applications with Docker and deploy workloads on Kubernetes</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Build automated CI/CD pipelines with testing, scanning, and safe rollbacks</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Automate switch, router, and firewall backups using Ansible, Jinja2, and Python</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Provision repeatable cloud networks using modular Terraform with remote state</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Showcase 4 GitHub-ready infrastructure automation projects in interviews</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPANDABLE IN-DEPTH CURRICULUM BREAKDOWN -->
+  <section id="curriculum" class="topic-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="pill-badge">8 Core Technical Domains</div>
+        <h2>In-Depth Curriculum Breakdown</h2>
+        <p class="lead-text">Click any module below to expand the complete technical scope, sub-topics, and practical outcomes.</p>
+      </div>
+      <div class="curriculum-accordion">
+        <details class="curriculum-item" open>
+          <summary>
+            <span class="curriculum-num">01</span>
+            <div class="curriculum-summary-text">
+              <h4>Cloud Networking (AWS VPC &amp; Azure VNet)</h4>
+              <span>Multi-tier subnetting, route tables, NAT Gateways, load balancers, and hybrid links</span>
+            </div>
+            <span class="curriculum-toggle-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="curriculum-body">
+            <p>Cloud outages and security breaches often stem from flat networks and overly broad ingress rules. You will design production-grade AWS VPC and Azure VNet architectures mirroring traditional enterprise segmentation principles.</p>
+            <ul class="curriculum-points">
+              <li>Non-overlapping CIDR allocation across production, staging, and on-prem branch networks</li>
+              <li>Public vs. private subnets, Internet/NAT Gateways, VPC endpoints, and route table priority</li>
+              <li>Stateful Security Groups vs. stateless NACLs / NSGs and Application Load Balancer (ALB) routing</li>
+              <li>Hybrid connectivity: Site-to-Site IPSec VPN, Transit Gateway, and dedicated circuit concepts</li>
+            </ul>
+            <div class="curriculum-outcome"><strong>Practical Outcome:</strong> Architect a multi-tier cloud network isolating databases and internal APIs from the public internet.</div>
+          </div>
+        </details>
+
+        <details class="curriculum-item">
+          <summary>
+            <span class="curriculum-num">02</span>
+            <div class="curriculum-summary-text">
+              <h4>Cloud IAM, Storage &amp; Cost Hygiene (FinOps)</h4>
+              <span>Least-privilege policies, encrypted object storage, tagging, and spend controls</span>
+            </div>
+            <span class="curriculum-toggle-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="curriculum-body">
+            <p>Move beyond static root keys and forgotten test servers. Learn how cloud engineers enforce identity boundaries, protect backups, and prevent surprise monthly billing spikes.</p>
+            <ul class="curriculum-points">
+              <li>Users, Groups, IAM Roles, temporary credentials (STS), MFA enforcement, and policy evaluation logic</li>
+              <li>Object storage (S3/Blob) versioning, lifecycle archival, encryption at rest (KMS), and blocking public access</li>
+              <li>Resource tagging standards, budget alerts, rightsizing idle instances, and orphan volume cleanup</li>
+              <li>CloudTrail / Activity Log auditing to answer "who changed what, from where, and when?"</li>
+            </ul>
+            <div class="curriculum-outcome"><strong>Practical Outcome:</strong> Deliver an auditable cloud governance baseline with zero hardcoded access keys.</div>
+          </div>
+        </details>
+
+        <details class="curriculum-item">
+          <summary>
+            <span class="curriculum-num">03</span>
+            <div class="curriculum-summary-text">
+              <h4>Docker Containers &amp; Image Security</h4>
+              <span>Multi-stage builds, Compose stacks, networking, volumes, and minimal images</span>
+            </div>
+            <span class="curriculum-toggle-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="curriculum-body">
+            <p>Understand how Linux namespaces and cgroups power modern containers so you can package applications consistently from laptop to production without bloated images or exposed secrets.</p>
+            <ul class="curriculum-points">
+              <li>Writing efficient multi-stage Dockerfiles, layer caching, and .dockerignore hygiene</li>
+              <li>Bridge/host networks, persistent volumes, healthchecks, and multi-service Docker Compose files</li>
+              <li>Running as non-root users, avoiding secrets inside image layers, and image vulnerability scanning</li>
+              <li>Debugging stopped containers, inspecting logs, and analyzing CPU/memory throttling</li>
+            </ul>
+            <div class="curriculum-outcome"><strong>Practical Outcome:</strong> Containerize a multi-tier service cleanly with predictable startup and resource limits.</div>
+          </div>
+        </details>
+
+        <details class="curriculum-item">
+          <summary>
+            <span class="curriculum-num">04</span>
+            <div class="curriculum-summary-text">
+              <h4>Kubernetes Operations Foundations</h4>
+              <span>Pods, Deployments, Services, Ingress, ConfigMaps, Secrets, and kubectl debugging</span>
+            </div>
+            <span class="curriculum-toggle-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="curriculum-body">
+            <p>Master the core Kubernetes objects you will encounter in daily cloud operations—focusing on deploying applications safely, scaling horizontally, and diagnosing broken pods quickly.</p>
+            <ul class="curriculum-points">
+              <li>Control plane vs. worker node architecture (API server, etcd, scheduler, kubelet, kube-proxy)</li>
+              <li>Manifests for Pods, Deployments, Rolling Updates, ClusterIP/NodePort/LoadBalancer Services, and Ingress</li>
+              <li>Injecting runtime configuration via ConfigMaps/Secrets, liveness/readiness probes, and resource requests/limits</li>
+              <li>Troubleshooting CrashLoopBackOff, ImagePullBackOff, Pending scheduling, and Service DNS issues</li>
+            </ul>
+            <div class="curriculum-outcome"><strong>Practical Outcome:</strong> Deploy and troubleshoot a self-healing containerized workload using kubectl.</div>
+          </div>
+        </details>
+
+        <details class="curriculum-item">
+          <summary>
+            <span class="curriculum-num">05</span>
+            <div class="curriculum-summary-text">
+              <h4>Git Workflows &amp; CI/CD Pipelines</h4>
+              <span>Branch protection, pull-request checks, automated builds, and safe deployments</span>
+            </div>
+            <span class="curriculum-toggle-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="curriculum-body">
+            <p>Automation without version control creates chaos. Learn to treat scripts, playbooks, and infrastructure definitions like software—tested automatically before touching production.</p>
+            <ul class="curriculum-points">
+              <li>Feature branching, clean commits, pull-request peer reviews, and resolving merge conflicts</li>
+              <li>Building GitHub Actions YAML workflows triggered by pushes, PRs, and scheduled cron runs</li>
+              <li>Pipeline stages: lint/syntax check, automated tests, artifact build, security scan, and deploy</li>
+              <li>Managing encrypted CI/CD secrets and implementing rollback strategies for failed releases</li>
+            </ul>
+            <div class="curriculum-outcome"><strong>Practical Outcome:</strong> Automate code-to-deployment validation with zero manual SSH copy-paste.</div>
+          </div>
+        </details>
+
+        <details class="curriculum-item">
+          <summary>
+            <span class="curriculum-num">06</span>
+            <div class="curriculum-summary-text">
+              <h4>Network Automation (Python, Netmiko &amp; REST APIs)</h4>
+              <span>Structured YAML/JSON parsing, SSH automation, and API telemetry collection</span>
+            </div>
+            <span class="curriculum-toggle-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="curriculum-body">
+            <p>Tailored specifically for infrastructure and network engineers—zero computer-science fluff. Automate repetitive CLI checks, inventory audits, and API calls across dozens of devices reliably.</p>
+            <ul class="curriculum-points">
+              <li>Python essentials for ops: data types, dictionaries/lists, loops, functions, try/except error handling</li>
+              <li>Parsing structured YAML/JSON files and reading device inventories safely</li>
+              <li>Multi-device SSH automation with Netmiko, saving running configs, and running pre/post-change diffs</li>
+              <li>Calling REST/RESTCONF APIs using Python requests and checking HTTP status codes &amp; pagination</li>
+            </ul>
+            <div class="curriculum-outcome"><strong>Practical Outcome:</strong> Build a reusable Python audit script replacing hours of manual switch/firewall checks.</div>
+          </div>
+        </details>
+
+        <details class="curriculum-item">
+          <summary>
+            <span class="curriculum-num">07</span>
+            <div class="curriculum-summary-text">
+              <h4>Ansible Configuration Management &amp; Jinja2</h4>
+              <span>Idempotent playbooks, reusable roles, templated configs, and Vault secrets</span>
+            </div>
+            <span class="curriculum-toggle-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="curriculum-body">
+            <p>Standardize configurations across Linux servers and network appliances without installing heavy agents. Learn declarative, idempotent automation that eliminates configuration drift.</p>
+            <ul class="curriculum-points">
+              <li>Inventories, group/host variables, facts gathering, handlers, and idempotency rules</li>
+              <li>Generating consistent NTP, SNMP, syslog, VLAN, and hardening configs from Jinja2 templates</li>
+              <li>Organizing multi-environment automation into clean reusable Roles</li>
+              <li>Protecting credentials with Ansible Vault and previewing impact safely using --check --diff</li>
+            </ul>
+            <div class="curriculum-outcome"><strong>Practical Outcome:</strong> Push standardized baselines across fleets while tracking every change safely.</div>
+          </div>
+        </details>
+
+        <details class="curriculum-item">
+          <summary>
+            <span class="curriculum-num">08</span>
+            <div class="curriculum-summary-text">
+              <h4>Infrastructure as Code (Terraform) &amp; Portfolio Review</h4>
+              <span>Reusable modules, remote state locking, drift detection, and PR plan reviews</span>
+            </div>
+            <span class="curriculum-toggle-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="curriculum-body">
+            <p>Provision and tear down identical staging and production environments with confidence. You will master Terraform workflows, safe state management, and how to present your automation portfolio in technical interviews.</p>
+            <ul class="curriculum-points">
+              <li>HCL fundamentals: providers, resources, variables, locals, outputs, data sources, and loops (for_each)</li>
+              <li>Remote encrypted backend state with locking to prevent concurrent team corruption</li>
+              <li>Building modular, reusable VPC/subnet/security-group packages across dev/stage/prod</li>
+              <li>Detecting out-of-band console drift via terraform plan and reviewing destroy/replace risks</li>
+            </ul>
+            <div class="curriculum-outcome"><strong>Practical Outcome:</strong> Ship a complete Terraform cloud module backed by documented GitHub CI checks.</div>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- WEEKLY ROADMAP -->
+  <section class="section-alt" style="padding:5rem 0">
+    <div class="container">
+      <div class="section-header">
+        <div class="pill-badge">Structured 10-Week Roadmap</div>
+        <h2>Weekly Modules &amp; Portfolio Deliverables</h2>
+      </div>
+      <div class="tech-compare-table-wrapper">
+        <table class="tech-compare-table">
+          <thead>
+            <tr><th>Weeks</th><th>Module Focus</th><th>Portfolio Deliverable</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Weeks 1–3</strong></td><td>AWS/Azure Networking, IAM &amp; Storage</td><td>Multi-subnet VPC/VNet architecture with private app tier, least-privilege IAM, and cost tags.</td></tr>
+            <tr><td><strong>Weeks 4–5</strong></td><td>Docker, Kubernetes &amp; CI/CD</td><td>Containerized web app deployed to Kubernetes via an automated GitHub Actions pipeline.</td></tr>
+            <tr><td><strong>Weeks 6–8</strong></td><td>Python (Netmiko), Ansible &amp; REST APIs</td><td>Automated backup + NTP/VLAN compliance audit across simulated switches/routers.</td></tr>
+            <tr><td><strong>Weeks 9–10</strong></td><td>Terraform IaC &amp; Interview Review</td><td>Reusable Terraform network module with remote state locking + architecture walkthrough.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- AUTOMATION PREVIEW -->
+  <section style="padding:5rem 0">
+    <div class="container">
+      <div class="section-header">
+        <div class="pill-badge">Hands-On NetDevOps Sample</div>
+        <h2>Automated Configuration Backup Concept (Ansible)</h2>
+        <p class="lead-text">Instead of logging into 40 switches manually, automate daily config backups and diff checks in one idempotent playbook.</p>
+      </div>
+      <div class="track-cli-box">
+<span class="cli-comment"># backup-configs.yml — declarative network backup workflow</span>
+- <span class="cli-cmd">name:</span> Archive running configurations
+  <span class="cli-cmd">hosts:</span> campus_switches
+  <span class="cli-cmd">gather_facts:</span> false
+  <span class="cli-cmd">tasks:</span>
+    - <span class="cli-cmd">name:</span> Capture running-config via CLI API
+      <span class="cli-cmd">ios_command:</span>
+        <span class="cli-cmd">commands:</span> [ "show running-config" ]
+      <span class="cli-cmd">register:</span> running_cfg
+    - <span class="cli-cmd">name:</span> Save timestamped backup to Git-tracked directory
+      <span class="cli-cmd">copy:</span>
+        <span class="cli-cmd">content:</span> "{{ running_cfg.stdout[0] }}"
+        <span class="cli-cmd">dest:</span> "./backups/{{ inventory_hostname }}.cfg"
+<span class="cli-ok"># Next step: diff backups automatically &amp; alert on unauthorized drift.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOOLS & KNOWLEDGE CENTER -->
+  <section class="section-alt" style="padding:4.5rem 0">
+    <div class="container">
+      <div class="section-header">
+        <div class="pill-badge">Tools &amp; Reference Stack</div>
+        <h2>Technologies &amp; Related Reading</h2>
+      </div>
+      <div class="track-tool-grid">
+        <span class="track-tool-pill">AWS / Azure Core</span>
+        <span class="track-tool-pill">Docker &amp; Compose</span>
+        <span class="track-tool-pill">Kubernetes</span>
+        <span class="track-tool-pill">GitHub Actions</span>
+        <span class="track-tool-pill">Terraform IaC</span>
+        <span class="track-tool-pill">Ansible &amp; Jinja2</span>
+        <span class="track-tool-pill">Python / Netmiko</span>
+        <span class="track-tool-pill">RESTCONF / JSON</span>
+      </div>
+      <div class="courses-grid" style="margin-top:2.5rem">
+        <a href="https://www.alankritaminfotech.in/knowledge-center/what-is-kubernetes.html" class="glossary-article-card">
+          <div class="glossary-card-cat">CLOUD &amp; CONTAINERS</div>
+          <h4>What Is Kubernetes?</h4>
+          <p>Architecture, Pods, Services, self-healing workloads, and when enterprises need container orchestration.</p>
+          <span class="glossary-read-link">Read Guide →</span>
+        </a>
+        <a href="https://www.alankritaminfotech.in/knowledge-center/iaas-vs-paas-vs-saas.html" class="glossary-article-card">
+          <div class="glossary-card-cat">CLOUD MODELS</div>
+          <h4>IaaS vs. PaaS vs. SaaS</h4>
+          <p>Shared responsibility boundaries, operational trade-offs, and selecting the right cloud deployment model.</p>
+          <span class="glossary-read-link">Read Guide →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERVIEW PREP -->
+  <section style="padding:5rem 0">
+    <div class="container">
+      <div class="section-header">
+        <div class="pill-badge">Interview Readiness &amp; FAQ</div>
+        <h2>Sample Technical Interview Questions</h2>
+      </div>
+      <div class="track-accordion">
+        <details>
+          <summary>What does "idempotency" mean in Ansible and Terraform?</summary>
+          <p>An idempotent operation produces the exact same desired state whether executed once or ten times. If a VLAN, firewall rule, or cloud subnet already matches the code definition, no duplicate or destructive change is applied.</p>
+        </details>
+        <details>
+          <summary>Why should Terraform state never be committed directly to a public Git repo?</summary>
+          <p>State files map real resource IDs and can contain sensitive attributes (keys, DB connection strings, private IPs). Production teams store state in an encrypted remote backend (such as S3 + DynamoDB locking) with strict IAM access.</p>
+        </details>
+        <details>
+          <summary>Do I need to be a software developer to join this track?</summary>
+          <p>No. The Python and scripting modules start from practical automation patterns—reading YAML/JSON, loops, error handling, and calling device/REST APIs—tailored specifically for infrastructure and network operations engineers.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding:0 0 4rem">
+    <div class="container">
+      <div class="module-nav-strip">
+        <a href="/courses/linux-virtualization-sysops/" class="module-nav-btn">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+          <div><div class="nav-label">Previous Track</div><div class="nav-title">Track 02: Linux, VMware &amp; SysOps</div></div>
+        </a>
+        <a href="/courses/cybersecurity-xdr/" class="module-nav-btn next">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          <div><div class="nav-label">Next Track</div><div class="nav-title">Track 04: Cybersecurity &amp; XDR →</div></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-banner" style="padding-top:0">
+    <div class="container">
+      <div class="cta-banner-inner">
+        <div class="pill-badge" style="margin:0 auto 1.5rem">Enrollment Open</div>
+        <h2>Automate Cloud &amp; Network Operations at Scale</h2>
+        <p>Target roles: Cloud Engineer, DevOps Associate, NetDevOps Engineer, Infrastructure Automation Specialist.</p>
+        <div class="cta-btn-group">
+          <a href="/enroll/?track=cloud-devops" class="btn btn-primary">Apply for Track 03 →</a>
+          <a href="/courses/" class="btn btn-secondary">Browse All Courses</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="/" class="brand-logo"><img src="/assets/logo_icon.png" alt="Logo" class="brand-logo-img"><div class="brand-text"><span class="brand-name">ALANKRITAM</span><span class="brand-tagline">TRAINING ACADEMY</span></div></a>
+        <p style="color:var(--text-secondary);margin-top:1rem;max-width:300px;font-size:0.88rem">Practical IT, cloud, security, and operations training cohorts with practitioner mentorship by Alankritam Infotech Pvt. Ltd.</p>
+      </div>
+      <div class="footer-links-col">
+        <h5>Academy</h5>
+        <ul><li><a href="/">Training Cohorts</a></li><li><a href="/mentor/">Lead Mentor</a></li><li><a href="/enroll/">Enroll in Cohort</a></li></ul>
+      </div>
+      <div class="footer-links-col">
+        <h5>Curriculum</h5>
+        <ul><li><a href="/courses/">All Courses &amp; Tracks</a></li><li><a href="/module-1.html">Module 1: System Architecture</a></li><li><a href="/module-3.html">Module 3: Automation</a></li><li><a href="/module-4.html">Module 4: Security &amp; AI</a></li></ul>
+      </div>
+      <div class="footer-links-col">
+        <h5>Enterprise</h5>
+        <ul><li><a href="https://www.alankritaminfotech.in/">Alankritam Enterprise ↗</a></li><li><a href="https://www.alankritaminfotech.in/products-licensing">Products &amp; Licensing</a></li><li><a href="https://www.alankritaminfotech.in/request-quote">Request a Quote / BOQ</a></li></ul>
+      </div>
+    </div>
+    <div class="container footer-bottom"><p>&copy; 2026 Alankritam Infotech Private Limited &bull; Alankritam Academy</p></div>
+  </footer>
+  <script src="/script.js?v=20261222"></script>
+</body>
+</html>

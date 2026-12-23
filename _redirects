@@ -1,0 +1,6 @@
+/academy / 301
+/academy/ / 301
+/academy/mentor /mentor/ 301
+/academy/courses/* /courses/:splat 301
+/courses.html /courses/ 301
+/enroll.html /enroll/ 301

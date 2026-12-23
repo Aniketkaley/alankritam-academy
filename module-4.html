@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Module 4: Cybersecurity &amp; Emerging Tech | Alankritam IT Academy</title>
+  <meta name="description" content="Understand threat vectors, design firewalls and zero-trust perimeters, and explore how AI and automation are transforming IT operations in 2026.">
+  <link rel="canonical" href="https://academy.alankritaminfotech.in/module-4.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Alankritam Infotech">
+  <meta property="og:title" content="Module 4: Cybersecurity &amp; Emerging Tech | Alankritam Academy">
+  <meta property="og:description" content="Master firewall architecture, zero-trust security models, NIST incident response, and AIOps fundamentals.">
+  <meta property="og:url" content="https://academy.alankritaminfotech.in/module-4.html">
+  <meta property="og:image" content="https://alankritaminfotech.in/assets/logo_official.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Module 4: Cybersecurity &amp; Emerging Tech | Alankritam Academy">
+  <meta name="twitter:description" content="Master firewall architecture, zero-trust security models, NIST incident response, and AIOps fundamentals.">
+  <meta name="twitter:image" content="https://alankritaminfotech.in/assets/logo_official.png">
+  <link rel="icon" type="image/png" href="/assets/logo_icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css?v=20261222">
+</head>
+<body>
+  <canvas id="bg-canvas"></canvas>
+  <div class="ambient-orb ambient-orb-1"></div>
+  <div class="ambient-orb ambient-orb-2"></div>
+  <div class="ambient-orb ambient-orb-3"></div>
+    <!-- ISOLATED ACADEMY UTILITY BAR -->
+  <div class="academy-utility-bar">
+    <div class="container utility-container">
+      <div class="utility-left">
+        <span class="academy-badge-pill">Alankritam Academy</span>
+        <span class="utility-item">IT Operations Training &amp; Hands-On Labs</span>
+      </div>
+      <a href="https://www.alankritaminfotech.in/" class="academy-back-link">← Back to Alankritam Enterprise</a>
+    </div>
+  </div>
+
+  <!-- ISOLATED ACADEMY SUB-NAVBAR -->
+  <nav class="navbar academy-navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="/" class="brand-logo">
+        <div class="logo-icon-wrapper"><img src="/assets/logo_icon.png" alt="Alankritam Academy" class="brand-logo-img"></div>
+        <div class="brand-text"><span class="brand-name">ALANKRITAM</span><span class="brand-tagline">TRAINING ACADEMY</span></div>
+      </a>
+      <ul class="nav-menu" id="navMenu">
+        <li class="nav-item"><a href="/" class="nav-link active">Training Cohorts</a></li>
+        <li class="nav-item"><a href="/mentor/" class="nav-link">Lead Mentor</a></li>
+        <li class="nav-item nav-mobile-cta"><a href="/enroll/" class="btn btn-primary">Enroll in Cohort</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="themeToggle" class="theme-toggle-btn" aria-label="Switch between dark and light theme" title="Switch theme">
+          <svg id="themeIconDark" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg id="themeIconLight" style="display:none;" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <a href="/enroll/" class="btn btn-primary btn-sm"><span>Enroll in Cohort</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navMenu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container"><div class="breadcrumb"><a href="index.html">Home</a><span class="breadcrumb-sep">/</span><a href="/courses/">Courses</a><span class="breadcrumb-sep">/</span><span class="breadcrumb-current">Module 4: Cybersecurity & Emerging Technologies</span></div></div>
+
+  <section class="module-hero-page">
+    <div class="container">
+      <div class="module-hero-grid">
+        <div>
+          <div class="pill-badge"><span style="font-family:var(--font-code);font-size:0.78rem;color:var(--brand-violet)">MODULE 04</span> &nbsp; CYBERSECURITY &amp; EMERGING TECHNOLOGIES</div>
+          <h1 style="font-size:2.8rem;font-weight:800;letter-spacing:-1px;margin-bottom:1rem">Cybersecurity &amp; <span class="gradient-text">Emerging Tech</span></h1>
+          <p style="font-size:1.1rem;color:var(--text-secondary);line-height:1.7;margin-bottom:1.75rem">Protect systems and stay ahead. Understand security threats and mitigation strategies, the role of firewalls and zero-trust architecture, and get a comprehensive overview of how AI is reshaping IT operations today.</p>
+          <div style="display:flex;gap:1rem;flex-wrap:wrap">
+            <a href="/enroll/" class="btn btn-primary">Enroll to Access Full Module →</a>
+            <a href="https://www.alankritaminfotech.in/knowledge-center/what-is-zero-trust.html" class="btn btn-secondary">Read: Zero Trust Architecture</a>
+          </div>
+          <div style="display:flex;gap:2rem;margin-top:2rem">
+            <div style="text-align:center"><div style="font-size:1.8rem;font-weight:800;color:var(--brand-violet)">8+</div><div style="font-size:0.8rem;color:var(--text-muted)">Threat Vectors Covered</div></div>
+            <div style="text-align:center"><div style="font-size:1.8rem;font-weight:800;color:var(--brand-gold)">1</div><div style="font-size:0.8rem;color:var(--text-muted)">Incident Scenario Lab</div></div>
+            <div style="text-align:center"><div style="font-size:1.8rem;font-weight:800;color:var(--brand-emerald)">NIST</div><div style="font-size:0.8rem;color:var(--text-muted)">Framework Aligned</div></div>
+          </div>
+        </div>
+        <div class="module-objectives-card">
+          <h4 style="color:var(--brand-violet)">🎯 Learning Objectives</h4>
+          <ul class="objectives-list">
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Identify the major threat vector categories: phishing, malware, insider threats</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Design firewall rulesets and DMZ network architectures</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Explain Zero Trust Architecture and least-privilege access</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Apply the NIST Incident Response Framework (Identify → Recover)</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Understand how AIOps and Large Language Models work in IT</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Prepare for cloud security essentials and shared responsibility models</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="topic-section">
+    <div class="container">
+      <div class="section-header"><div class="pill-badge">Module 4 Deep Dives</div><h2>What You'll Master in This Module</h2></div>
+      <div class="topics-deep-grid">
+        <div class="topic-deep-card">
+          <div style="margin-bottom:1rem;color:var(--brand-violet)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <h4>Cybersecurity Threat Landscape</h4>
+          <p>Map the full taxonomy of modern cyber threats: Phishing and spear-phishing, social engineering, ransomware, APT (Advanced Persistent Threats), supply chain attacks, DDoS vectors, and insider threats. Understand attacker motivations, tactics (MITRE ATT&CK framework), and real-world breach case studies from enterprise environments.</p>
+        </div>
+        <div class="topic-deep-card">
+          <div style="margin-bottom:1rem;color:var(--brand-blue)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
+          <h4>Firewall Architecture &amp; DMZ Design</h4>
+          <p>Understand stateful vs stateless packet filtering, write effective firewall rulesets (permit/deny logic, port-based and application-aware rules), design three-tier DMZ architectures for web-facing services, and configure NAT/PAT for outbound internet access. Learn to read and write actual firewall policy documents used in enterprise IT teams.</p>
+        </div>
+        <div class="topic-deep-card">
+          <div style="margin-bottom:1rem;color:var(--brand-cyan)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8.56 2.75c4.37 6.03 6.02 9.42 8.03 17.72m2.54-15.38c-3.72 4.35-8.94 5.66-16.88 5.85m19.5 1.9c-3.5-.93-6.63-.82-8.94 0-2.58.92-5.01 2.86-7.44 6.32"/></svg></div>
+          <h4>Zero Trust Security Architecture</h4>
+          <p>Move beyond perimeter defense. Understand the "never trust, always verify" principle: identity-based access, micro-segmentation, continuous authentication, and least-privilege access controls. Map how Zero Trust applies to remote workers, cloud workloads, and SaaS applications in post-pandemic enterprise environments.</p>
+        </div>
+        <div class="topic-deep-card">
+          <div style="margin-bottom:1rem;color:var(--brand-amber)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+          <h4>NIST Incident Response Framework</h4>
+          <p>Apply the five-phase NIST Cybersecurity Framework to real incidents: Identify → Protect → Detect → Respond → Recover. Write incident response plans, conduct tabletop exercises, document chain of custody for forensic evidence, and produce post-incident reports that satisfy regulatory requirements (GDPR, PCI-DSS, ISO 27001).</p>
+        </div>
+        <div class="topic-deep-card">
+          <div style="margin-bottom:1rem;color:var(--brand-emerald)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a10 10 0 1 0 10 10"/><path d="M8 10a4 4 0 0 1 7.56-1.9"/><circle cx="20" cy="4" r="2"/></svg></div>
+          <h4>AIOps &amp; AI in IT Operations</h4>
+          <p>Understand how Large Language Models, anomaly detection algorithms, and predictive analytics are being applied in NOC environments: auto-remediation of common alerts, intelligent ticket routing, log analysis at scale, and AI-assisted RCA. No coding required — focus on concepts, workflow integration, and vendor tool evaluation.</p>
+        </div>
+        <div class="topic-deep-card">
+          <div style="margin-bottom:1rem;color:var(--brand-violet)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg></div>
+          <h4>Cloud Security &amp; Shared Responsibility</h4>
+          <p>Understand the shared responsibility model across AWS, Azure, and GCP: what the cloud provider secures vs what you own. Cover IAM policy design, S3/blob storage access controls, VPC network security groups, and cloud-native monitoring tools. Understand the fundamental posture differences between on-prem and cloud security operations.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Security Scenario Lab -->
+  <section style="padding:5rem 0">
+    <div class="container">
+      <div class="section-header"><div class="pill-badge">Interactive Lab</div><h2>Security Incident Scenario Lab</h2><p class="lead-text">Select a security scenario and work through the NIST-aligned response runbook. The same methodology used in enterprise SOC teams worldwide.</p></div>
+      <div class="sandbox-tool-card active" style="display:block">
+        <div class="logic-simulator-grid" id="securitySection">
+          <div class="sim-control-panel">
+            <h4>Select Security Scenario</h4>
+            <div class="scenario-buttons">
+              <button class="scenario-btn active" data-scenario="phish" data-sec-scenario="phish">
+                <div class="scenario-icon">🎣</div><div><strong>Phishing Attack</strong><p>User clicked malicious link</p></div>
+              </button>
+              <button class="scenario-btn" data-scenario="ransom" data-sec-scenario="ransom">
+                <div class="scenario-icon">🔒</div><div><strong>Ransomware Alert</strong><p>Encrypted files detected</p></div>
+              </button>
+              <button class="scenario-btn" data-scenario="breach" data-sec-scenario="breach">
+                <div class="scenario-icon">🚨</div><div><strong>Data Exfiltration</strong><p>Anomalous outbound traffic</p></div>
+              </button>
+            </div>
+          </div>
+          <div class="sim-output-panel" id="secSimOutputPanel">
+            <div class="sim-output-header"><span class="indicator-dot" style="background:var(--brand-violet)"></span><span id="secSimTitle">PHISHING INCIDENT — NIST IR RESPONSE RUNBOOK</span></div>
+            <div class="sim-steps-list" id="secSimStepsList">
+              <div class="sim-step completed"><div class="step-num">01</div><div class="step-text"><strong>IDENTIFY:</strong> Email security gateway flags suspicious URL click from user account.</div></div>
+              <div class="sim-step completed"><div class="step-num">02</div><div class="step-text"><strong>PROTECT:</strong> Account immediately disabled. Active sessions terminated. IT Security alerted.</div></div>
+              <div class="sim-step active"><div class="step-num">03</div><div class="step-text"><strong>DETECT:</strong> Review endpoint logs, browser history, and email header forensics for payload indicators...</div></div>
+              <div class="sim-step pending"><div class="step-num">04</div><div class="step-text"><strong>RESPOND:</strong> Isolate endpoint from network. Run AV scan. Capture memory dump for forensics.</div></div>
+              <div class="sim-step pending"><div class="step-num">05</div><div class="step-text"><strong>RECOVER:</strong> Re-image affected system. Restore from clean backup. Reset credentials with MFA enforced.</div></div>
+              <div class="sim-step pending"><div class="step-num">06</div><div class="step-text"><strong>LESSON:</strong> Add email domain to blocklist. Schedule phishing awareness training for team.</div></div>
+            </div>
+            <button class="btn btn-secondary" id="nextSecStep" style="margin-top:1.25rem">Execute Next Step →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding:0 0 5rem"><div class="container"><div class="module-nav-strip"><a href="/module-3.html" class="module-nav-btn"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg><div><div class="nav-label">Previous Module</div><div class="nav-title">Module 3: Logic &amp; Automation</div></div></a><a href="/enroll/" class="module-nav-btn next" style="background:linear-gradient(135deg,rgba(251,191,36,0.1),rgba(99,102,241,0.1));border-color:var(--brand-gold)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg><div><div class="nav-label">You've Completed All Modules!</div><div class="nav-title">Apply Now — Enroll in the Full Program →</div></div></a></div></div></section>
+
+  <section class="cta-banner" style="padding-top:0"><div class="container"><div class="cta-banner-inner"><div class="pill-badge" style="margin:0 auto 1.5rem">Module 4 of 4 Complete</div><h2>Ready to Secure Your IT Career?</h2><p>Cybersecurity knowledge is the most in-demand skill across all enterprise IT roles. You're one cohort away from building it properly.</p><div class="cta-btn-group"><a href="/enroll/" class="btn btn-primary">Apply for Next Cohort →</a><a href="/courses/" class="btn btn-secondary">Review All Modules</a></div></div></div></section>
+    <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="/" class="brand-logo">
+          <img src="/assets/logo_icon.png" alt="Logo" class="brand-logo-img">
+          <div class="brand-text"><span class="brand-name">ALANKRITAM</span><span class="brand-tagline">TRAINING ACADEMY</span></div>
+        </a>
+        <p style="color:var(--text-secondary);margin-top:1rem;max-width:300px;font-size:0.88rem">Practical IT, cloud, security, and operations training cohorts with practitioner mentorship by Alankritam Infotech Pvt. Ltd.</p>
+      </div>
+      <div class="footer-links-col">
+        <h5>Academy</h5>
+        <ul>
+          <li><a href="/">Training Cohorts</a></li>
+          <li><a href="/mentor/">Lead Mentor</a></li>
+          <li><a href="/enroll/">Enroll in Cohort</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-col">
+        <h5>Curriculum Modules</h5>
+        <ul>
+          <li><a href="/module-1.html">Module 1: System Architecture</a></li>
+          <li><a href="/module-2.html">Module 2: Networking</a></li>
+          <li><a href="/module-3.html">Module 3: Automation</a></li>
+          <li><a href="/module-4.html">Module 4: Security &amp; AI</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-col">
+        <h5>Enterprise</h5>
+        <ul>
+          <li><a href="https://www.alankritaminfotech.in/">Alankritam Enterprise ↗</a></li>
+          <li><a href="https://www.alankritaminfotech.in/products-licensing">Products &amp; Licensing</a></li>
+          <li><a href="https://www.alankritaminfotech.in/request-quote">Request a Quote / BOQ</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Alankritam Infotech Private Limited &bull; Alankritam Academy</p>
+    </div>
+  </footer>
+  <script src="/script.js?v=20261222"></script>
+</body>
+</html>

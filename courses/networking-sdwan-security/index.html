@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Computer Networking, Firewall &amp; SD-WAN Security | Alankritam Academy</title>
+  <meta name="description" content="8-week hands-on track covering Computer Networking, OSPF/BGP routing, NGFW firewalls, IPSec VPNs, SD-WAN security, and practical packet troubleshooting.">
+  <link rel="canonical" href="https://academy.alankritaminfotech.in/courses/networking-sdwan-security/">
+  <link rel="icon" type="image/png" href="/assets/logo_icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css?v=20261222">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Course",
+    "name": "Computer Networking, Firewall & SD-WAN Security",
+    "description": "An 8-week practitioner-led course covering enterprise switching, routing (OSPF/BGP), next-generation firewalls, IPSec VPNs, SD-WAN traffic steering, and packet-level troubleshooting.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Alankritam Academy (Alankritam Infotech Private Limited)",
+      "url": "https://academy.alankritaminfotech.in/"
+    },
+    "educationalLevel": "Beginner to Intermediate",
+    "timeRequired": "P8W",
+    "inLanguage": "en"
+  }
+  </script>
+</head>
+<body>
+  <canvas id="bg-canvas"></canvas>
+  <div class="ambient-orb ambient-orb-1"></div>
+  <div class="ambient-orb ambient-orb-2"></div>
+  <div class="ambient-orb ambient-orb-3"></div>
+
+  <div class="academy-utility-bar">
+    <div class="container utility-container">
+      <div class="utility-left">
+        <span class="academy-badge-pill">Alankritam Academy</span>
+        <span class="utility-item">Practical IT, Cloud &amp; Security Training</span>
+      </div>
+      <a href="https://www.alankritaminfotech.in/" class="academy-back-link">← Back to Alankritam Enterprise</a>
+    </div>
+  </div>
+
+  <nav class="navbar academy-navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="/" class="brand-logo">
+        <div class="logo-icon-wrapper"><img src="/assets/logo_icon.png" alt="Alankritam Academy" class="brand-logo-img"></div>
+        <div class="brand-text"><span class="brand-name">ALANKRITAM</span><span class="brand-tagline">TRAINING ACADEMY</span></div>
+      </a>
+      <ul class="nav-menu" id="navMenu">
+        <li class="nav-item"><a href="/" class="nav-link active">Training Cohorts</a></li>
+        <li class="nav-item"><a href="/mentor/" class="nav-link">Lead Mentor</a></li>
+        <li class="nav-item nav-mobile-cta"><a href="/enroll/?track=networking-sdwan" class="btn btn-primary">Enroll in Cohort</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="themeToggle" class="theme-toggle-btn" aria-label="Switch between dark and light theme" title="Switch theme">
+          <svg id="themeIconDark" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg id="themeIconLight" style="display:none;" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <a href="/enroll/?track=networking-sdwan" class="btn btn-primary btn-sm"><span>Enroll in Track</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navMenu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container" style="padding-top:1.5rem">
+    <div class="breadcrumb">
+      <a href="/">Academy</a><span class="breadcrumb-sep">/</span>
+      <a href="/courses/">Courses</a><span class="breadcrumb-sep">/</span>
+      <span class="breadcrumb-current">Networking, Firewall &amp; SD-WAN Security</span>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <section class="module-hero-page">
+    <div class="container">
+      <div class="module-hero-grid">
+        <div>
+          <div class="pill-badge"><span class="indicator-dot"></span><span>TRACK 01 &bull; NETWORKING &amp; PERIMETER SECURITY</span></div>
+          <h1 style="font-size:2.6rem;font-weight:800;letter-spacing:-1px;margin-bottom:1rem">Computer Networking, Firewall &amp; <span class="gradient-text">SD-WAN Security</span></h1>
+          <p class="lead-text">Build production-ready campus networking, routing, next-generation firewall (NGFW), and multi-branch SD-WAN skills. Every concept is grounded in enterprise topologies, packet analysis, and real troubleshooting checklists used in production NOCs.</p>
+          <div style="display:flex;gap:1rem;flex-wrap:wrap;margin-top:1.5rem">
+            <a href="/enroll/?track=networking-sdwan" class="btn btn-primary">Apply for This Track →</a>
+            <a href="#curriculum" class="btn btn-secondary">Explore Syllabus ↓</a>
+          </div>
+          <div class="track-meta-bar">
+            <div class="track-meta-item"><span class="track-meta-label">Duration</span><span class="track-meta-val">8 Weeks (8 Deep Domains)</span></div>
+            <div class="track-meta-item"><span class="track-meta-label">Skill Level</span><span class="track-meta-val">Beginner → Intermediate</span></div>
+            <div class="track-meta-item"><span class="track-meta-label">Prerequisites</span><span class="track-meta-val">Basic IT / Networking concepts</span></div>
+            <div class="track-meta-item"><span class="track-meta-label">Format</span><span class="track-meta-val">Cohort, Self-Paced, Corporate</span></div>
+          </div>
+        </div>
+        <div class="module-objectives-card">
+          <h4>What You Will Be Able To Do</h4>
+          <ul class="objectives-list">
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Design clean IPv4 CIDR addressing plans, VLANs, 802.1Q trunks, and redundant Layer 2 topologies</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Configure and troubleshoot OSPF multi-area routing and enterprise BGP peering</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Build zone-based NGFW policies, SNAT/DNAT rules, IPS profiles, and SSL/TLS inspection</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Deploy IPSec IKEv2 VPNs and SD-WAN SLA-based path steering across dual-ISP branches</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Isolate asymmetric routing, MTU/MSS drops, and VPN Phase 1/2 mismatches using packet captures</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Answer real NOC, Network Engineer, and Firewall Admin interview scenarios confidently</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPANDABLE IN-DEPTH CURRICULUM BREAKDOWN -->
+  <section id="curriculum" class="topic-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="pill-badge">8 Core Technical Domains</div>
+        <h2>In-Depth Curriculum Breakdown</h2>
+        <p class="lead-text">Click any module below to expand the complete technical scope, sub-topics, and practical outcomes.</p>
+      </div>
+      <div class="curriculum-accordion">
+        <details class="curriculum-item" open>
+          <summary>
+            <span class="curriculum-num">01</span>
+            <div class="curriculum-summary-text">
+              <h4>Packet Flow, Subnetting &amp; CIDR Architecture</h4>
+              <span>OSI/TCP-IP encapsulation, VLSM planning, and enterprise IP addressing schemes</span>
+            </div>
+            <span class="curriculum-toggle-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="curriculum-body">
+            <p>Understand exactly how data moves from an application socket to electrical/optical signals on the wire and back. You will design conflict-free IPv4 addressing schemas for headquarters, remote branches, server VLANs, and point-to-point WAN links—preventing future subnet exhaustion and overlapping VPN ranges.</p>
+            <ul class="curriculum-points">
+              <li>Frame-to-packet encapsulation across Ethernet II, ARP, IPv4/IPv6 headers, ICMP, TCP, and UDP</li>
+              <li>TCP 3-way handshake, sequence/ACK numbers, window scaling, graceful FIN vs. RST teardowns</li>
+              <li>VLSM/CIDR subnetting for campus LANs, DMZs, guest Wi-Fi, and /30 or /31 routed transit links</li>
+              <li>DHCP DORA lease lifecycle, relay agents (ip helper-address), and recursive vs. authoritative DNS</li>
+            </ul>
+            <div class="curriculum-outcome"><strong>Practical Outcome:</strong> Build a complete multi-site IP allocation plan ready for OSPF summarization and IPSec VPN peering.</div>
+          </div>
+        </details>
+
+        <details class="curriculum-item">
+          <summary>
+            <span class="curriculum-num">02</span>
+            <div class="curriculum-summary-text">
+              <h4>Campus Switching, VLANs &amp; Layer 2 Redundancy</h4>
+              <span>802.1Q trunking, STP loop prevention, LACP aggregation, and access hardening</span>
+            </div>
+            <span class="curriculum-toggle-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="curriculum-body">
+            <p>Enterprise LAN outages frequently trace back to misconfigured trunks, accidental switching loops, or missing root-bridge priorities. This module walks through resilient access-distribution-core switching design and port-level security controls.</p>
+            <ul class="curriculum-points">
+              <li>MAC address learning, CAM table aging, broadcast/unknown-unicast flooding behavior</li>
+              <li>IEEE 802.1Q VLAN tagging, native VLAN best practices, voice VLANs, and inter-VLAN routing (SVIs)</li>
+              <li>Spanning Tree Protocol (RSTP / Rapid-PVST+): root bridge placement, PortFast, BPDU Guard</li>
+              <li>Link Aggregation (LACP 802.3ad) troubleshooting, port-security, DHCP Snooping, and Dynamic ARP Inspection</li>
+            </ul>
+            <div class="curriculum-outcome"><strong>Practical Outcome:</strong> Architect a loop-free, segmented campus LAN separating users, VoIP, IoT, servers, and management traffic.</div>
+          </div>
+        </details>
+
+        <details class="curriculum-item">
+          <summary>
+            <span class="curriculum-num">03</span>
+            <div class="curriculum-summary-text">
+              <h4>Enterprise Routing: Static, OSPF &amp; BGP</h4>
+              <span>Longest Prefix Match, multi-area OSPF design, and dual-ISP eBGP edge peering</span>
+            </div>
+            <span class="curriculum-toggle-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="curriculum-body">
+            <p>Master how routers make forwarding decisions in complex enterprise backbones and internet edges. You will trace neighbor state machines, diagnose stuck adjacencies, and engineer deterministic primary/backup failover paths.</p>
+            <ul class="curriculum-points">
+              <li>Routing table anatomy: Longest Prefix Match, Administrative Distance, metric calculation, recursive lookups</li>
+              <li>OSPF multi-area design: Hello/Dead timers, neighbor states (Down → Full), DR/BDR election, LSAs, summarization</li>
+              <li>BGP peering fundamentals: eBGP vs. iBGP, AS-Path, Local Preference, MED, route filtering, and dual-ISP homing</li>
+              <li>First-Hop Redundancy Protocols (HSRP/VRRP) and floating static routes with IP SLA tracking</li>
+            </ul>
+            <div class="curriculum-outcome"><strong>Practical Outcome:</strong> Troubleshoot route flaps, missing prefixes, and suboptimal egress paths across multi-ISP designs.</div>
+          </div>
+        </details>
+
+        <details class="curriculum-item">
+          <summary>
+            <span class="curriculum-num">04</span>
+            <div class="curriculum-summary-text">
+              <h4>Next-Generation Firewall (NGFW) Policies &amp; HA</h4>
+              <span>Zone-based design, App-ID control, IPS/URL filtering, and Active-Passive clustering</span>
+            </div>
+            <span class="curriculum-toggle-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="curriculum-body">
+            <p>Modern perimeter defense inspects applications, users, and payloads—not just TCP/UDP ports. Learn vendor-neutral NGFW architecture applicable across FortiGate, Palo Alto, and Sophos deployments, including safe rulebase hygiene and HA failover.</p>
+            <ul class="curriculum-points">
+              <li>Security zones (Trust, Untrust, DMZ, Guest, Server) and least-privilege top-down rule evaluation</li>
+              <li>Application control, IPS/IDS signature profiles, DNS sinkholing, web/URL categorization, and logging</li>
+              <li>Implicit deny, shadow-rule detection, hit-count auditing, and safe change-window rollback procedures</li>
+              <li>Active-Passive vs. Active-Active HA clusters, session state synchronization, and split-brain prevention</li>
+            </ul>
+            <div class="curriculum-outcome"><strong>Practical Outcome:</strong> Author clean, audit-ready NGFW policy tables with verified failover behavior.</div>
+          </div>
+        </details>
+
+        <details class="curriculum-item">
+          <summary>
+            <span class="curriculum-num">05</span>
+            <div class="curriculum-summary-text">
+              <h4>NAT/PAT, SSL/TLS Inspection &amp; DMZ Publishing</h4>
+              <span>SNAT/DNAT translation flows, hairpin NAT, and encrypted traffic visibility</span>
+            </div>
+            <span class="curriculum-toggle-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="curriculum-body">
+            <p>Address translation and TLS inspection are two of the most common sources of production support tickets. This module demystifies exact packet header rewrites during NAT and shows how to inspect encrypted traffic without breaking SaaS or banking apps.</p>
+            <ul class="curriculum-points">
+              <li>Source NAT (interface overload/PAT, static IP pools) and Destination NAT (VIP port forwarding)</li>
+              <li>Hairpin / U-Turn NAT for internal users accessing publicly published DMZ services</li>
+              <li>Firewall policy evaluation order: pre-NAT vs. post-NAT addresses across vendors</li>
+              <li>SSL/TLS forward &amp; inbound inspection, enterprise CA deployment, and certificate-pinning exemptions</li>
+            </ul>
+            <div class="curriculum-outcome"><strong>Practical Outcome:</strong> Safely publish internal web services through a DMZ while maintaining full inspectable telemetry.</div>
+          </div>
+        </details>
+
+        <details class="curriculum-item">
+          <summary>
+            <span class="curriculum-num">06</span>
+            <div class="curriculum-summary-text">
+              <h4>IPSec VPNs (IKEv2) &amp; Remote Access Connectivity</h4>
+              <span>Policy vs. route-based tunnels, Phase 1/2 negotiation, and NAT-Traversal</span>
+            </div>
+            <span class="curriculum-toggle-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="curriculum-body">
+            <p>Site-to-site VPN instability stalls branch operations. You will understand every cryptographic handshake step inside IKEv2 and IPSec so you can bring tunnels up cleanly across mixed-vendor firewalls and debug failures in minutes.</p>
+            <ul class="curriculum-points">
+              <li>IKEv2 SA (Phase 1) vs. Child SA / IPSec SA (Phase 2) authentication and encryption proposals</li>
+              <li>Policy-based vs. route-based (VTI) VPNs and running dynamic routing (OSPF/BGP) over tunnels</li>
+              <li>ESP (IP protocol 50), UDP 500 / UDP 4500 NAT-Traversal, Perfect Forward Secrecy (PFS), and DPD timers</li>
+              <li>SSL/IPSec remote-access VPN integration with MFA and split-tunnel vs. full-tunnel routing trade-offs</li>
+            </ul>
+            <div class="curriculum-outcome"><strong>Practical Outcome:</strong> Diagnose and fix Phase 1/2 mismatches, overlapping subnets, and tunnel flap events rapidly.</div>
+          </div>
+        </details>
+
+        <details class="curriculum-item">
+          <summary>
+            <span class="curriculum-num">07</span>
+            <div class="curriculum-summary-text">
+              <h4>Multi-Site SD-WAN Architecture &amp; Path Steering</h4>
+              <span>Underlay vs. overlay design, SLA probes, and application-aware failover</span>
+            </div>
+            <span class="curriculum-toggle-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="curriculum-body">
+            <p>Learn how enterprises replace expensive legacy MPLS circuits with intelligent dual-ISP/LTE SD-WAN fabrics that measure live link quality and automatically steer voice, ERP, and SaaS traffic around brownouts.</p>
+            <ul class="curriculum-points">
+              <li>Underlay transports (MPLS, Broadband ILL, 4G/5G) vs. encrypted overlay control/data planes</li>
+              <li>Hub-and-spoke vs. full-mesh vs. dynamic branch-to-branch shortcut topologies</li>
+              <li>Performance SLA probes measuring latency, jitter, and packet loss per WAN member</li>
+              <li>Local Internet Breakout (DIA) vs. backhauling SaaS traffic through HQ security stacks</li>
+            </ul>
+            <div class="curriculum-outcome"><strong>Practical Outcome:</strong> Design resilient branch connectivity with measurable failover times and lower WAN spend.</div>
+          </div>
+        </details>
+
+        <details class="curriculum-item">
+          <summary>
+            <span class="curriculum-num">08</span>
+            <div class="curriculum-summary-text">
+              <h4>Packet-Level Practical Troubleshooting &amp; Interview Prep</h4>
+              <span>Wireshark captures, MTU/MSS clamping, asymmetric routing, and NOC war-room triage</span>
+            </div>
+            <span class="curriculum-toggle-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="curriculum-body">
+            <p>Bring the entire stack together using a disciplined troubleshooting methodology. Instead of guessing or blindly rebooting gear, you will prove root cause with counters, routing lookups, debug flows, and packet captures.</p>
+            <ul class="curriculum-points">
+              <li>Systematic OSI divide-and-conquer triage: ping, traceroute, MTR, ARP/MAC tables, interface CRC drops</li>
+              <li>Wireshark &amp; tcpdump display filters for TCP retransmissions, zero-window stalls, and TLS alert codes</li>
+              <li>Resolving MTU/MSS blackholes over IPSec/GRE tunnels where ICMP works but HTTPS hangs</li>
+              <li>Firewall session table checks, asymmetric routing detection, and live mock NOC interview drills</li>
+            </ul>
+            <div class="curriculum-outcome"><strong>Practical Outcome:</strong> Walk into technical interviews ready to trace any connectivity failure from cable to application.</div>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- WEEKLY ROADMAP TABLE -->
+  <section class="section-alt" style="padding:5rem 0">
+    <div class="container">
+      <div class="section-header">
+        <div class="pill-badge">Structured 8-Week Roadmap</div>
+        <h2>Weekly Modules &amp; Practical Deliverables</h2>
+        <p class="lead-text">Every phase concludes with a concrete architecture or troubleshooting deliverable you can explain in interviews.</p>
+      </div>
+      <div class="tech-compare-table-wrapper">
+        <table class="tech-compare-table">
+          <thead>
+            <tr><th>Weeks</th><th>Module Focus</th><th>Practical Deliverable</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Weeks 1–2</strong></td><td>Switching, VLANs, CIDR &amp; Routing</td><td>Design a 3-VLAN campus topology with LACP uplinks, inter-VLAN routing, and OSPF area 0 adjacency.</td></tr>
+            <tr><td><strong>Weeks 3–4</strong></td><td>NGFW Policies, NAT &amp; HA Failover</td><td>Segment LAN/DMZ/WAN zones, publish an internal web server via DNAT, and validate Active-Passive failover.</td></tr>
+            <tr><td><strong>Weeks 5–6</strong></td><td>IPSec VPNs &amp; Dual-ISP SD-WAN</td><td>Build dual-ISP IPSec tunnels between HQ and branch with latency SLA steering for VoIP/ERP traffic.</td></tr>
+            <tr><td><strong>Weeks 7–8</strong></td><td>Troubleshooting Capstone &amp; Interviews</td><td>Diagnose 5 realistic fault scenarios (MTU, DNS, asymmetric path, bad PSK, STP loop) + mock NOC panel.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOOLS & KNOWLEDGE CENTER -->
+  <section style="padding:4.5rem 0">
+    <div class="container">
+      <div class="section-header">
+        <div class="pill-badge">Tools &amp; Reference Stack</div>
+        <h2>Protocols, Platforms &amp; Reading Guides</h2>
+      </div>
+      <div class="track-tool-grid">
+        <span class="track-tool-pill">Cisco / Enterprise CLI</span>
+        <span class="track-tool-pill">FortiGate NGFW Concepts</span>
+        <span class="track-tool-pill">Palo Alto Zone Policies</span>
+        <span class="track-tool-pill">OSPF &amp; BGP</span>
+        <span class="track-tool-pill">IPSec IKEv2</span>
+        <span class="track-tool-pill">SD-WAN SLA Steering</span>
+        <span class="track-tool-pill">Wireshark &amp; tcpdump</span>
+        <span class="track-tool-pill">NetFlow / Syslog</span>
+      </div>
+      <div class="courses-grid" style="margin-top:2.5rem">
+        <a href="https://www.alankritaminfotech.in/knowledge-center/enterprise-firewall-sdwan-sizing-guide.html" class="glossary-article-card">
+          <div class="glossary-card-cat">BUYER &amp; ARCHITECTURE GUIDE</div>
+          <h4>Enterprise Firewall &amp; SD-WAN Sizing Guide</h4>
+          <p>How real throughput, SSL inspection, and concurrent sessions affect NGFW and branch appliance design.</p>
+          <span class="glossary-read-link">Read Guide →</span>
+        </a>
+        <a href="https://www.alankritaminfotech.in/knowledge-center/what-is-vlan.html" class="glossary-article-card">
+          <div class="glossary-card-cat">NETWORKING CORE</div>
+          <h4>What Is a VLAN? (802.1Q Segmentation)</h4>
+          <p>Trunking, tagging, broadcast domains, and inter-VLAN routing explained with enterprise examples.</p>
+          <span class="glossary-read-link">Read Guide →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERVIEW PREP & FAQ -->
+  <section class="section-alt" style="padding:5rem 0">
+    <div class="container">
+      <div class="section-header">
+        <div class="pill-badge">Interview Readiness &amp; FAQ</div>
+        <h2>Sample Technical Interview Questions</h2>
+        <p class="lead-text">Click each question to preview the depth of practical reasoning taught inside the cohort.</p>
+      </div>
+      <div class="track-accordion">
+        <details>
+          <summary>Why might an IPSec VPN tunnel show Phase 1 Up, yet Phase 2 fails to establish?</summary>
+          <p>Phase 1 (IKE SA) authenticates peers and builds the control channel, while Phase 2 (IPSec SA) negotiates traffic selectors (local/remote subnets), encryption/hashing proposals, or PFS groups. A mismatch in proxy IDs/selectors, lifetime, or PFS—or a firewall rule blocking ESP (IP proto 50) / UDP 4500—commonly causes Phase 2 failure.</p>
+        </details>
+        <details>
+          <summary>What causes intermittent packet drops on a VPN even though ping succeeds?</summary>
+          <p>Small ICMP packets pass easily, whereas larger TCP/HTTPS payloads exceed the tunnel MTU after IPSec header encapsulation. Fixing interface MTU and enabling TCP MSS clamping (commonly 1360–1400 bytes) prevents silent drops when the Don't Fragment (DF) bit is set.</p>
+        </details>
+        <details>
+          <summary>How does a stateful firewall handle asymmetric routing differently from a router?</summary>
+          <p>A router forwards packets based solely on the destination IP table. A stateful firewall tracks TCP session state (SYN, SYN-ACK, ACK); if return traffic bypasses the firewall or takes a different active node, the session is missing from its state table and gets dropped.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRACK NAV -->
+  <section style="padding:3rem 0 4rem">
+    <div class="container">
+      <div class="module-nav-strip">
+        <a href="/courses/" class="module-nav-btn">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+          <div><div class="nav-label">Back to</div><div class="nav-title">All Academy Tracks</div></div>
+        </a>
+        <a href="/courses/linux-virtualization-sysops/" class="module-nav-btn next">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          <div><div class="nav-label">Next Track</div><div class="nav-title">Track 02: Linux, VMware &amp; SysOps →</div></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-banner" style="padding-top:0">
+    <div class="container">
+      <div class="cta-banner-inner">
+        <div class="pill-badge" style="margin:0 auto 1.5rem">Enrollment Open</div>
+        <h2>Ready to Master Networking &amp; Perimeter Security?</h2>
+        <p>Target roles: NOC Engineer, Network Support Engineer, Firewall Administrator, SD-WAN Specialist. No upfront payment required to apply.</p>
+        <div class="cta-btn-group">
+          <a href="/enroll/?track=networking-sdwan" class="btn btn-primary">Apply for Track 01 →</a>
+          <a href="/mentor/" class="btn btn-secondary">Meet Lead Mentor</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="/" class="brand-logo"><img src="/assets/logo_icon.png" alt="Logo" class="brand-logo-img"><div class="brand-text"><span class="brand-name">ALANKRITAM</span><span class="brand-tagline">TRAINING ACADEMY</span></div></a>
+        <p style="color:var(--text-secondary);margin-top:1rem;max-width:300px;font-size:0.88rem">Practical IT, cloud, security, and operations training cohorts with practitioner mentorship by Alankritam Infotech Pvt. Ltd.</p>
+      </div>
+      <div class="footer-links-col">
+        <h5>Academy</h5>
+        <ul><li><a href="/">Training Cohorts</a></li><li><a href="/mentor/">Lead Mentor</a></li><li><a href="/enroll/">Enroll in Cohort</a></li></ul>
+      </div>
+      <div class="footer-links-col">
+        <h5>Curriculum</h5>
+        <ul><li><a href="/courses/">All Courses &amp; Tracks</a></li><li><a href="/module-1.html">Module 1: System Architecture</a></li><li><a href="/module-2.html">Module 2: Networking</a></li><li><a href="/module-4.html">Module 4: Security &amp; AI</a></li></ul>
+      </div>
+      <div class="footer-links-col">
+        <h5>Enterprise</h5>
+        <ul><li><a href="https://www.alankritaminfotech.in/">Alankritam Enterprise ↗</a></li><li><a href="https://www.alankritaminfotech.in/products-licensing">Products &amp; Licensing</a></li><li><a href="https://www.alankritaminfotech.in/request-quote">Request a Quote / BOQ</a></li></ul>
+      </div>
+    </div>
+    <div class="container footer-bottom"><p>&copy; 2026 Alankritam Infotech Private Limited &bull; Alankritam Academy</p></div>
+  </footer>
+  <script src="/script.js?v=20261222"></script>
+</body>
+</html>

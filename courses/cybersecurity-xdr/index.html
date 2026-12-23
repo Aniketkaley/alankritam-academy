@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cybersecurity, SOC Operations &amp; XDR Defense | Alankritam Academy</title>
+  <meta name="description" content="8-week hands-on Cybersecurity &amp; XDR track covering MITRE ATT&amp;CK, SIEM alert triage, EDR/XDR containment, Zero Trust, and NIST incident response playbooks.">
+  <link rel="canonical" href="https://academy.alankritaminfotech.in/courses/cybersecurity-xdr/">
+  <link rel="icon" type="image/png" href="/assets/logo_icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css?v=20261222">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Course",
+    "name": "Cybersecurity, SOC Operations & XDR Defense",
+    "description": "An 8-week blue-team course covering threat vectors, MITRE ATT&CK, EDR/XDR telemetry, SIEM log correlation, Zero Trust identity controls, and NIST 800-61 incident response.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Alankritam Academy (Alankritam Infotech Private Limited)",
+      "url": "https://academy.alankritaminfotech.in/"
+    },
+    "educationalLevel": "Beginner to Intermediate",
+    "timeRequired": "P8W",
+    "inLanguage": "en"
+  }
+  </script>
+</head>
+<body>
+  <canvas id="bg-canvas"></canvas>
+  <div class="ambient-orb ambient-orb-1"></div>
+  <div class="ambient-orb ambient-orb-2"></div>
+  <div class="ambient-orb ambient-orb-3"></div>
+
+  <div class="academy-utility-bar">
+    <div class="container utility-container">
+      <div class="utility-left">
+        <span class="academy-badge-pill">Alankritam Academy</span>
+        <span class="utility-item">Practical IT, Cloud &amp; Security Training</span>
+      </div>
+      <a href="https://www.alankritaminfotech.in/" class="academy-back-link">← Back to Alankritam Enterprise</a>
+    </div>
+  </div>
+
+  <nav class="navbar academy-navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="/" class="brand-logo">
+        <div class="logo-icon-wrapper"><img src="/assets/logo_icon.png" alt="Alankritam Academy" class="brand-logo-img"></div>
+        <div class="brand-text"><span class="brand-name">ALANKRITAM</span><span class="brand-tagline">TRAINING ACADEMY</span></div>
+      </a>
+      <ul class="nav-menu" id="navMenu">
+        <li class="nav-item"><a href="/" class="nav-link active">Training Cohorts</a></li>
+        <li class="nav-item"><a href="/mentor/" class="nav-link">Lead Mentor</a></li>
+        <li class="nav-item nav-mobile-cta"><a href="/enroll/?track=cybersecurity-xdr" class="btn btn-primary">Enroll in Cohort</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="themeToggle" class="theme-toggle-btn" aria-label="Switch between dark and light theme" title="Switch theme">
+          <svg id="themeIconDark" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg id="themeIconLight" style="display:none;" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <a href="/enroll/?track=cybersecurity-xdr" class="btn btn-primary btn-sm"><span>Enroll in Track</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navMenu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container" style="padding-top:1.5rem">
+    <div class="breadcrumb">
+      <a href="/">Academy</a><span class="breadcrumb-sep">/</span>
+      <a href="/courses/">Courses</a><span class="breadcrumb-sep">/</span>
+      <span class="breadcrumb-current">Cybersecurity &amp; XDR Defense</span>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <section class="module-hero-page">
+    <div class="container">
+      <div class="module-hero-grid">
+        <div>
+          <div class="pill-badge"><span class="indicator-dot"></span><span>TRACK 04 &bull; BLUE-TEAM SOC &amp; XDR SECURITY</span></div>
+          <h1 style="font-size:2.6rem;font-weight:800;letter-spacing:-1px;margin-bottom:1rem">Cybersecurity, SOC Operations &amp; <span class="gradient-text">XDR Defense</span></h1>
+          <p class="lead-text">Learn practical defensive cybersecurity used inside modern Security Operations Centers: threat mapping (MITRE ATT&amp;CK), EDR/XDR endpoint telemetry, SIEM log correlation, Zero Trust access controls, and structured NIST incident response.</p>
+          <div style="display:flex;gap:1rem;flex-wrap:wrap;margin-top:1.5rem">
+            <a href="/enroll/?track=cybersecurity-xdr" class="btn btn-primary">Apply for This Track →</a>
+            <a href="#curriculum" class="btn btn-secondary">Explore Syllabus ↓</a>
+          </div>
+          <div class="track-meta-bar">
+            <div class="track-meta-item"><span class="track-meta-label">Duration</span><span class="track-meta-val">8 Weeks (8 Deep Domains)</span></div>
+            <div class="track-meta-item"><span class="track-meta-label">Skill Level</span><span class="track-meta-val">Beginner → Intermediate</span></div>
+            <div class="track-meta-item"><span class="track-meta-label">Prerequisites</span><span class="track-meta-val">Basic OS &amp; Networking</span></div>
+            <div class="track-meta-item"><span class="track-meta-label">Format</span><span class="track-meta-val">Cohort, Self-Paced, Corporate</span></div>
+          </div>
+        </div>
+        <div class="module-objectives-card">
+          <h4>What You Will Be Able To Do</h4>
+          <ul class="objectives-list">
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Map real-world phishing, ransomware, and lateral movement chains to MITRE ATT&amp;CK</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Investigate suspicious process trees, PowerShell abuse, and persistence via EDR/XDR</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Correlate Windows Event Logs, Linux auditd, DNS, and firewall Syslog inside a SIEM</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Separate true-positive intrusions from benign noisy alerts without blind escalation</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Apply Zero Trust principles (MFA, PAM, least privilege, micro-segmentation)</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Execute NIST 800-61 containment, eradication, recovery, and post-incident reporting</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPANDABLE IN-DEPTH CURRICULUM BREAKDOWN -->
+  <section id="curriculum" class="topic-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="pill-badge">8 Core Technical Domains</div>
+        <h2>In-Depth Curriculum Breakdown</h2>
+        <p class="lead-text">Click any module below to expand the complete technical scope, sub-topics, and practical outcomes.</p>
+      </div>
+      <div class="curriculum-accordion">
+        <details class="curriculum-item" open>
+          <summary>
+            <span class="curriculum-num">01</span>
+            <div class="curriculum-summary-text">
+              <h4>Threat Landscape &amp; MITRE ATT&amp;CK Mapping</h4>
+              <span>Attack kill-chains, initial access vectors, lateral movement, and C2 behavior</span>
+            </div>
+            <span class="curriculum-toggle-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="curriculum-body">
+            <p>Defenders need to think in attacker workflows, not isolated IOCs. You will trace complete enterprise intrusion sequences from initial phishing or exposed edge vulnerability to privilege escalation, lateral movement, and data exfiltration.</p>
+            <ul class="curriculum-points">
+              <li>Initial access vectors: spear-phishing, malicious macros, exposed RDP/VPN, unpatched public services</li>
+              <li>Mapping real ransomware campaigns to MITRE ATT&amp;CK tactics and technique IDs</li>
+              <li>Understanding Living-off-the-Land binaries (LOLBins) vs. dropped malware payloads</li>
+              <li>Identifying persistence mechanisms across scheduled tasks, registry run keys, and Linux cron/systemd</li>
+            </ul>
+            <div class="curriculum-outcome"><strong>Practical Outcome:</strong> Deconstruct real breach reports into actionable ATT&amp;CK detection gaps.</div>
+          </div>
+        </details>
+
+        <details class="curriculum-item">
+          <summary>
+            <span class="curriculum-num">02</span>
+            <div class="curriculum-summary-text">
+              <h4>EDR &amp; XDR Endpoint Telemetry</h4>
+              <span>Behavioral detection, process trees, host isolation, and cross-domain visibility</span>
+            </div>
+            <span class="curriculum-toggle-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="curriculum-body">
+            <p>Legacy signature-only antivirus misses fileless and memory-resident attacks. Learn how modern EDR and XDR platforms correlate endpoint processes with email, identity, network, and cloud telemetry to surface multi-stage threats early.</p>
+            <ul class="curriculum-points">
+              <li>Reading parent-child process trees (e.g., WINWORD.EXE spawning cmd.exe or encoded PowerShell)</li>
+              <li>Comparing EDR (endpoint-only) vs. XDR (endpoint + email + identity + network + cloud correlation)</li>
+              <li>Executing safe containment: network host isolation, killing malicious processes, quarantining artifacts</li>
+              <li>Differentiating true behavioral alerts from benign admin scripts and IT automation tools</li>
+            </ul>
+            <div class="curriculum-outcome"><strong>Practical Outcome:</strong> Triage endpoint alerts systematically and isolate compromised hosts with zero panic.</div>
+          </div>
+        </details>
+
+        <details class="curriculum-item">
+          <summary>
+            <span class="curriculum-num">03</span>
+            <div class="curriculum-summary-text">
+              <h4>SIEM Log Ingestion &amp; Correlation Rules</h4>
+              <span>Windows Event IDs, Linux auditd, DNS/proxy telemetry, and anomaly detection</span>
+            </div>
+            <span class="curriculum-toggle-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="curriculum-body">
+            <p>A SIEM is only as strong as the telemetry flowing into it and the logic correlating those events. You will focus on the exact high-value log sources SOC analysts inspect daily—without drowning in useless noise.</p>
+            <ul class="curriculum-points">
+              <li>Key Windows Security Event IDs: 4624/4625 (logon), 4688 (process), 4720 (account created), 7045 (service)</li>
+              <li>Linux auth/secure logs, sudo execution trails, SSH brute-force bursts, and auditd file watches</li>
+              <li>Firewall deny logs, DNS query bursts (DGA/tunneling hints), and outbound proxy user-agent anomalies</li>
+              <li>Normalization, parsing fields, time-window correlation, and reducing duplicate noisy rules</li>
+            </ul>
+            <div class="curriculum-outcome"><strong>Practical Outcome:</strong> Spot brute-force-to-success compromises and suspicious outbound beaconing across raw logs.</div>
+          </div>
+        </details>
+
+        <details class="curriculum-item">
+          <summary>
+            <span class="curriculum-num">04</span>
+            <div class="curriculum-summary-text">
+              <h4>SOC Alert Triage &amp; Threat Hunting</h4>
+              <span>True vs. false positives, IOC enrichment, hypothesis-driven hunts, and escalation</span>
+            </div>
+            <span class="curriculum-toggle-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="curriculum-body">
+            <p>Learn the repeatable L1/L2 SOC analyst workflow: verifying context, enriching hashes/IPs/domains safely, determining blast radius, and writing crisp escalation tickets that save L3 responders hours.</p>
+            <ul class="curriculum-points">
+              <li>Classifying True Positive, False Positive, and Benign True Positive alerts accurately</li>
+              <li>Safe IOC enrichment (file hashes, domains, ASNs, email headers SPF/DKIM/DMARC alignment)</li>
+              <li>Tracing blast radius: which users, hosts, and subnets interacted with a confirmed indicator?</li>
+              <li>Writing concise incident handover notes with UTC timestamps, evidence excerpts, and recommended actions</li>
+            </ul>
+            <div class="curriculum-outcome"><strong>Practical Outcome:</strong> Produce audit-ready SOC triage tickets with verified root-cause evidence.</div>
+          </div>
+        </details>
+
+        <details class="curriculum-item">
+          <summary>
+            <span class="curriculum-num">05</span>
+            <div class="curriculum-summary-text">
+              <h4>Zero Trust, ZTNA &amp; Identity Protection</h4>
+              <span>MFA, conditional access, PAM vaulting, least privilege, and micro-segmentation</span>
+            </div>
+            <span class="curriculum-toggle-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="curriculum-body">
+            <p>Modern attackers don't always "break in"—they log in with stolen credentials. Understand how Zero Trust limits blast radius by verifying every user, device, and request continuously.</p>
+            <ul class="curriculum-points">
+              <li>Core Zero Trust pillars: Verify Explicitly, Least Privilege Access, Assume Breach</li>
+              <li>Phishing-resistant MFA, conditional access risk policies, and detecting impossible-travel sign-ins</li>
+              <li>Privileged Access Management (PAM): eliminating shared admin passwords, JIT access, session recording</li>
+              <li>Replacing flat VPN access with application-level Zero Trust Network Access (ZTNA)</li>
+            </ul>
+            <div class="curriculum-outcome"><strong>Practical Outcome:</strong> Design an identity-first Zero Trust hardening checklist for hybrid offices.</div>
+          </div>
+        </details>
+
+        <details class="curriculum-item">
+          <summary>
+            <span class="curriculum-num">06</span>
+            <div class="curriculum-summary-text">
+              <h4>SOAR Playbooks &amp; Automated Containment</h4>
+              <span>SIEM vs. SOAR roles, enrichment automation, firewall blocks, and approval gates</span>
+            </div>
+            <span class="curriculum-toggle-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="curriculum-body">
+            <p>Manual copy-paste enrichment slows response times during active attacks. Understand how SOAR platforms orchestrate API calls across ticketing, email gateways, identity providers, and firewalls safely.</p>
+            <ul class="curriculum-points">
+              <li>SIEM (collect, correlate, alert) vs. SOAR (orchestrate, enrich, automate, track SLA)</li>
+              <li>Automating phishing triage: extracting URLs/attachments, checking reputation, notifying reporters</li>
+              <li>Human-in-the-loop approval gates before blocking subnets or disabling executive accounts</li>
+              <li>Measuring SOC efficiency via Mean Time to Detect (MTTD), Respond (MTTR), and Containment (MTTC)</li>
+            </ul>
+            <div class="curriculum-outcome"><strong>Practical Outcome:</strong> Blueprint an automated phishing-to-ticket SOAR playbook with safe rollback steps.</div>
+          </div>
+        </details>
+
+        <details class="curriculum-item">
+          <summary>
+            <span class="curriculum-num">07</span>
+            <div class="curriculum-summary-text">
+              <h4>Vulnerability Management &amp; Hardening Baselines</h4>
+              <span>CVSS prioritization, asset exposure, CIS Benchmarks, and audit exception hygiene</span>
+            </div>
+            <span class="curriculum-toggle-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="curriculum-body">
+            <p>Security teams cannot patch ten thousand CVEs overnight. Learn risk-based vulnerability prioritization combining CVSS severity, active exploitation status (KEV), and real network exposure.</p>
+            <ul class="curriculum-points">
+              <li>CVSS base scores vs. real business risk (internet-facing edge gear vs. isolated internal hosts)</li>
+              <li>Patch SLA tiers (Critical / High / Medium / Low) and coordinating safe maintenance windows with IT Ops</li>
+              <li>Applying CIS hardening benchmarks to OS, browsers, cloud storage, and network gear</li>
+              <li>Tracking compensating controls and time-bound risk exceptions for compliance audits</li>
+            </ul>
+            <div class="curriculum-outcome"><strong>Practical Outcome:</strong> Turn raw vulnerability scan exports into realistic, prioritized remediation sprints.</div>
+          </div>
+        </details>
+
+        <details class="curriculum-item">
+          <summary>
+            <span class="curriculum-num">08</span>
+            <div class="curriculum-summary-text">
+              <h4>NIST 800-61 Incident Response Drills</h4>
+              <span>Preparation, detection, containment, eradication, recovery, and RCA lessons learned</span>
+            </div>
+            <span class="curriculum-toggle-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="curriculum-body">
+            <p>Walk through end-to-end tabletop incident response simulations grounded in NIST SP 800-61. Practice calm decision-making, evidence preservation, clean recovery, and executive-ready root-cause reporting.</p>
+            <ul class="curriculum-points">
+              <li>Phase 1: IR playbooks, contact trees, out-of-band communication channels, and backup verification</li>
+              <li>Phase 2: Scoping impacted identities, endpoints, servers, and timeline reconstruction</li>
+              <li>Phase 3: Short-term containment, credential rotation, clean rebuilds, and safe service restoration</li>
+              <li>Phase 4: Blameless post-incident lessons learned and updating detection rules to prevent recurrence</li>
+            </ul>
+            <div class="curriculum-outcome"><strong>Practical Outcome:</strong> Complete a simulated ransomware IR report and mock SOC Analyst interview panel.</div>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- WEEKLY ROADMAP -->
+  <section class="section-alt" style="padding:5rem 0">
+    <div class="container">
+      <div class="section-header">
+        <div class="pill-badge">Structured 8-Week Roadmap</div>
+        <h2>Weekly Modules &amp; Practical Deliverables</h2>
+      </div>
+      <div class="tech-compare-table-wrapper">
+        <table class="tech-compare-table">
+          <thead>
+            <tr><th>Weeks</th><th>Module Focus</th><th>Practical Deliverable</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Weeks 1–2</strong></td><td>Threat Landscape &amp; MITRE ATT&amp;CK</td><td>Map a multi-stage phishing-to-ransomware case study to MITRE ATT&amp;CK tactics and defensive controls.</td></tr>
+            <tr><td><strong>Weeks 3–4</strong></td><td>EDR/XDR Telemetry &amp; Zero Trust</td><td>Analyze suspicious process trees and draft a Zero Trust / PAM hardening checklist for branch offices.</td></tr>
+            <tr><td><strong>Weeks 5–6</strong></td><td>SIEM Correlation &amp; SOC Triage</td><td>Investigate simulated Windows/Linux/DNS logs, isolate IOCs, and write structured L1/L2 triage tickets.</td></tr>
+            <tr><td><strong>Weeks 7–8</strong></td><td>NIST Incident Response &amp; Interviews</td><td>Run a tabletop containment drill + post-incident RCA report and complete a mock SOC Analyst panel.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOOLS & KNOWLEDGE CENTER -->
+  <section style="padding:4.5rem 0">
+    <div class="container">
+      <div class="section-header">
+        <div class="pill-badge">Tools &amp; Reference Stack</div>
+        <h2>Security Stack &amp; Related Reading</h2>
+      </div>
+      <div class="track-tool-grid">
+        <span class="track-tool-pill">MITRE ATT&amp;CK</span>
+        <span class="track-tool-pill">NIST 800-61 IR</span>
+        <span class="track-tool-pill">EDR / XDR Concepts</span>
+        <span class="track-tool-pill">SIEM &amp; Syslog</span>
+        <span class="track-tool-pill">SOAR Playbooks</span>
+        <span class="track-tool-pill">Zero Trust / ZTNA</span>
+        <span class="track-tool-pill">PAM &amp; MFA</span>
+        <span class="track-tool-pill">CVSS &amp; CIS Baselines</span>
+      </div>
+      <div class="courses-grid" style="margin-top:2.5rem">
+        <a href="https://www.alankritaminfotech.in/knowledge-center/siem-vs-soar.html" class="glossary-article-card">
+          <div class="glossary-card-cat">SOC OPERATIONS</div>
+          <h4>SIEM vs. SOAR Explained</h4>
+          <p>How log correlation, threat detection, and automated response playbooks work together in enterprise SOCs.</p>
+          <span class="glossary-read-link">Read Guide →</span>
+        </a>
+        <a href="https://www.alankritaminfotech.in/knowledge-center/what-is-zero-trust.html" class="glossary-article-card">
+          <div class="glossary-card-cat">SECURITY ARCHITECTURE</div>
+          <h4>What Is Zero Trust Architecture?</h4>
+          <p>Continuous identity verification, least privilege, and micro-segmentation principles for hybrid IT.</p>
+          <span class="glossary-read-link">Read Guide →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERVIEW PREP -->
+  <section class="section-alt" style="padding:5rem 0">
+    <div class="container">
+      <div class="section-header">
+        <div class="pill-badge">Interview Readiness &amp; FAQ</div>
+        <h2>Sample SOC Analyst Interview Questions</h2>
+      </div>
+      <div class="track-accordion">
+        <details>
+          <summary>What is the difference between EDR and XDR?</summary>
+          <p>EDR (Endpoint Detection &amp; Response) monitors and responds solely on endpoints (laptops/servers). XDR (Extended Detection &amp; Response) correlates telemetry across endpoints, email, identity providers, firewalls/network, and cloud workloads to expose multi-stage attacks faster.</p>
+        </details>
+        <details>
+          <summary>If an endpoint shows signs of active ransomware encryption, what is your immediate first step?</summary>
+          <p>Isolate the infected host from the network immediately (via EDR host containment or disabling its switch/VLAN port) to stop lateral movement and SMB encryption of shared drives—while preserving volatile memory/evidence rather than blindly wiping the machine.</p>
+        </details>
+        <details>
+          <summary>What distinguishes a True Positive, False Positive, and Benign True Positive?</summary>
+          <p>A True Positive is confirmed malicious activity. A False Positive is a benign event mistakenly flagged as malicious. A Benign True Positive happens when an alert correctly detects a real risky tool or scan—such as an authorized internal vulnerability scan.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding:3rem 0 4rem">
+    <div class="container">
+      <div class="module-nav-strip">
+        <a href="/courses/cloud-devops-automation/" class="module-nav-btn">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+          <div><div class="nav-label">Previous Track</div><div class="nav-title">Track 03: Cloud, DevOps &amp; Automation</div></div>
+        </a>
+        <a href="/courses/servicenow-itsm-itom/" class="module-nav-btn next">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          <div><div class="nav-label">Next Track</div><div class="nav-title">Track 05: ServiceNow ITSM &amp; ITOM →</div></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-banner" style="padding-top:0">
+    <div class="container">
+      <div class="cta-banner-inner">
+        <div class="pill-badge" style="margin:0 auto 1.5rem">Enrollment Open</div>
+        <h2>Step Into SOC &amp; XDR Security Operations</h2>
+        <p>Target roles: SOC Analyst L1/L2, Security Operations Engineer, XDR/Endpoint Administrator, Incident Response Associate.</p>
+        <div class="cta-btn-group">
+          <a href="/enroll/?track=cybersecurity-xdr" class="btn btn-primary">Apply for Track 04 →</a>
+          <a href="/courses/" class="btn btn-secondary">Browse All Courses</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="/" class="brand-logo"><img src="/assets/logo_icon.png" alt="Logo" class="brand-logo-img"><div class="brand-text"><span class="brand-name">ALANKRITAM</span><span class="brand-tagline">TRAINING ACADEMY</span></div></a>
+        <p style="color:var(--text-secondary);margin-top:1rem;max-width:300px;font-size:0.88rem">Practical IT, cloud, security, and operations training cohorts with practitioner mentorship by Alankritam Infotech Pvt. Ltd.</p>
+      </div>
+      <div class="footer-links-col">
+        <h5>Academy</h5>
+        <ul><li><a href="/">Training Cohorts</a></li><li><a href="/mentor/">Lead Mentor</a></li><li><a href="/enroll/">Enroll in Cohort</a></li></ul>
+      </div>
+      <div class="footer-links-col">
+        <h5>Curriculum</h5>
+        <ul><li><a href="/courses/">All Courses &amp; Tracks</a></li><li><a href="/module-1.html">Module 1: System Architecture</a></li><li><a href="/module-2.html">Module 2: Networking</a></li><li><a href="/module-4.html">Module 4: Security &amp; AI</a></li></ul>
+      </div>
+      <div class="footer-links-col">
+        <h5>Enterprise</h5>
+        <ul><li><a href="https://www.alankritaminfotech.in/">Alankritam Enterprise ↗</a></li><li><a href="https://www.alankritaminfotech.in/products-licensing">Products &amp; Licensing</a></li><li><a href="https://www.alankritaminfotech.in/request-quote">Request a Quote / BOQ</a></li></ul>
+      </div>
+    </div>
+    <div class="container footer-bottom"><p>&copy; 2026 Alankritam Infotech Private Limited &bull; Alankritam Academy</p></div>
+  </footer>
+  <script src="/script.js?v=20261222"></script>
+</body>
+</html>

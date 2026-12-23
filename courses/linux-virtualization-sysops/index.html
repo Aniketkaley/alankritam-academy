@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Linux System Administration, VMware &amp; Enterprise SysOps | Alankritam Academy</title>
+  <meta name="description" content="8-week practical IT Infrastructure Training covering Linux System Administration, LVM/RAID storage, VMware vSphere/ESXi virtualization, and Enterprise Systems Operations.">
+  <link rel="canonical" href="https://academy.alankritaminfotech.in/courses/linux-virtualization-sysops/">
+  <link rel="icon" type="image/png" href="/assets/logo_icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css?v=20261222">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Course",
+    "name": "Linux System Administration, VMware & Enterprise SysOps",
+    "description": "An 8-week practical IT infrastructure course covering Linux administration, storage management, systemd, VMware vSphere/ESXi virtualization, and production server troubleshooting.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Alankritam Academy (Alankritam Infotech Private Limited)",
+      "url": "https://academy.alankritaminfotech.in/"
+    },
+    "educationalLevel": "Beginner to Intermediate",
+    "timeRequired": "P8W",
+    "inLanguage": "en"
+  }
+  </script>
+</head>
+<body>
+  <canvas id="bg-canvas"></canvas>
+  <div class="ambient-orb ambient-orb-1"></div>
+  <div class="ambient-orb ambient-orb-2"></div>
+  <div class="ambient-orb ambient-orb-3"></div>
+
+  <div class="academy-utility-bar">
+    <div class="container utility-container">
+      <div class="utility-left">
+        <span class="academy-badge-pill">Alankritam Academy</span>
+        <span class="utility-item">Practical IT, Cloud &amp; Security Training</span>
+      </div>
+      <a href="https://www.alankritaminfotech.in/" class="academy-back-link">← Back to Alankritam Enterprise</a>
+    </div>
+  </div>
+
+  <nav class="navbar academy-navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="/" class="brand-logo">
+        <div class="logo-icon-wrapper"><img src="/assets/logo_icon.png" alt="Alankritam Academy" class="brand-logo-img"></div>
+        <div class="brand-text"><span class="brand-name">ALANKRITAM</span><span class="brand-tagline">TRAINING ACADEMY</span></div>
+      </a>
+      <ul class="nav-menu" id="navMenu">
+        <li class="nav-item"><a href="/" class="nav-link active">Training Cohorts</a></li>
+        <li class="nav-item"><a href="/mentor/" class="nav-link">Lead Mentor</a></li>
+        <li class="nav-item nav-mobile-cta"><a href="/enroll/?track=linux-sysops" class="btn btn-primary">Enroll in Cohort</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="themeToggle" class="theme-toggle-btn" aria-label="Switch between dark and light theme" title="Switch theme">
+          <svg id="themeIconDark" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg id="themeIconLight" style="display:none;" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <a href="/enroll/?track=linux-sysops" class="btn btn-primary btn-sm"><span>Enroll in Track</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navMenu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container" style="padding-top:1.5rem">
+    <div class="breadcrumb">
+      <a href="/">Academy</a><span class="breadcrumb-sep">/</span>
+      <a href="/courses/">Courses</a><span class="breadcrumb-sep">/</span>
+      <span class="breadcrumb-current">Linux, Virtualization &amp; SysOps</span>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <section class="module-hero-page">
+    <div class="container">
+      <div class="module-hero-grid">
+        <div>
+          <div class="pill-badge"><span class="indicator-dot"></span><span>TRACK 02 &bull; SYSTEMS &amp; INFRASTRUCTURE OPERATIONS</span></div>
+          <h1 style="font-size:2.6rem;font-weight:800;letter-spacing:-1px;margin-bottom:1rem">Linux System Administration, VMware &amp; <span class="gradient-text">Enterprise SysOps</span></h1>
+          <p class="lead-text">Practical IT Infrastructure Training focused on operating Linux servers, configuring enterprise storage (LVM/RAID), administering VMware vSphere/ESXi clusters, and resolving real production outages under SLA pressure.</p>
+          <div style="display:flex;gap:1rem;flex-wrap:wrap;margin-top:1.5rem">
+            <a href="/enroll/?track=linux-sysops" class="btn btn-primary">Apply for This Track →</a>
+            <a href="#curriculum" class="btn btn-secondary">Explore Syllabus ↓</a>
+          </div>
+          <div class="track-meta-bar">
+            <div class="track-meta-item"><span class="track-meta-label">Duration</span><span class="track-meta-val">8 Weeks (8 Deep Domains)</span></div>
+            <div class="track-meta-item"><span class="track-meta-label">Skill Level</span><span class="track-meta-val">Beginner → Intermediate</span></div>
+            <div class="track-meta-item"><span class="track-meta-label">Prerequisites</span><span class="track-meta-val">Basic OS concepts</span></div>
+            <div class="track-meta-item"><span class="track-meta-label">Format</span><span class="track-meta-val">Cohort, Self-Paced, Corporate</span></div>
+          </div>
+        </div>
+        <div class="module-objectives-card">
+          <h4>What You Will Be Able To Do</h4>
+          <ul class="objectives-list">
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Administer RHEL/Ubuntu servers, users, sudoers, SSH keys, and SELinux/firewalld</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Provision LVM volumes, XFS/ext4 filesystems, RAID arrays, and NFS/iSCSI mounts</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Manage systemd units, journalctl logs, patching workflows, and cron/timer jobs</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Configure VMware ESXi hosts, vSwitches, datastores, vMotion, HA, and DRS clusters</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Diagnose CPU saturation, iowait spikes, OOM killer events, and inode exhaustion</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Plan backups, test disaster recovery (RTO/RPO), and operate iDRAC/iLO remote consoles</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPANDABLE IN-DEPTH CURRICULUM BREAKDOWN -->
+  <section id="curriculum" class="topic-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="pill-badge">8 Core Technical Domains</div>
+        <h2>In-Depth Curriculum Breakdown</h2>
+        <p class="lead-text">Click any module below to expand the complete technical scope, sub-topics, and practical outcomes.</p>
+      </div>
+      <div class="curriculum-accordion">
+        <details class="curriculum-item" open>
+          <summary>
+            <span class="curriculum-num">01</span>
+            <div class="curriculum-summary-text">
+              <h4>Linux Boot Sequence, Kernel &amp; systemd Operations</h4>
+              <span>GRUB2, initramfs, PID 1 service lifecycle, targets, and journalctl diagnostics</span>
+            </div>
+            <span class="curriculum-toggle-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="curriculum-body">
+            <p>When a production Linux server fails to boot or a critical daemon crashes silently, knowing the boot chain and systemd internals separates senior administrators from guesswork. You will inspect kernel logs, rescue broken targets, and write clean service units.</p>
+            <ul class="curriculum-points">
+              <li>Full boot path: UEFI/BIOS → GRUB2 → Kernel &amp; initramfs → systemd (PID 1) targets</li>
+              <li>Creating custom systemd service units with Restart=on-failure, EnvironmentFile, and CPU/RAM quotas</li>
+              <li>Filtering persistent logs with journalctl (-u, --since, -p err) and boot timing via systemd-analyze</li>
+              <li>Single-user/emergency recovery procedures and diagnosing Ring 0 kernel vs. Ring 3 user-space errors</li>
+            </ul>
+            <div class="curriculum-outcome"><strong>Practical Outcome:</strong> Recover unbootable systems safely and build self-restarting production services.</div>
+          </div>
+        </details>
+
+        <details class="curriculum-item">
+          <summary>
+            <span class="curriculum-num">02</span>
+            <div class="curriculum-summary-text">
+              <h4>Storage, LVM, Enterprise RAID &amp; Filesystems</h4>
+              <span>Online volume expansion, RAID redundancy math, ext4 vs. XFS, and fstab safety</span>
+            </div>
+            <span class="curriculum-toggle-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="curriculum-body">
+            <p>Storage mistakes are unforgiving in production. This module builds confident hands-on habits for partitioning disks, provisioning flexible LVM pools, sizing RAID levels accurately, and rescuing full filesystems without data loss.</p>
+            <ul class="curriculum-points">
+              <li>Physical Volumes (PV), Volume Groups (VG), Logical Volumes (LV), and online filesystem expansion</li>
+              <li>RAID 0, 1, 5, 6, 10 capacity, fault tolerance, rebuild risk, and hot-spare behavior</li>
+              <li>XFS vs. ext4 comparison, mount options (noexec, nodev, UUIDs), and safe /etc/fstab validation (mount -a)</li>
+              <li>Block (iSCSI/SAN) vs. File (NFS/NAS) storage integration and resolving inode exhaustion</li>
+            </ul>
+            <div class="curriculum-outcome"><strong>Practical Outcome:</strong> Expand production storage pools live and prevent boot failures caused by bad fstab entries.</div>
+          </div>
+        </details>
+
+        <details class="curriculum-item">
+          <summary>
+            <span class="curriculum-num">03</span>
+            <div class="curriculum-summary-text">
+              <h4>Identity, POSIX Permissions &amp; SSH Hardening</h4>
+              <span>Least-privilege sudoers, ACLs, SELinux/AppArmor, and host-level firewalling</span>
+            </div>
+            <span class="curriculum-toggle-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="curriculum-body">
+            <p>Securing Linux servers begins with strong access control—not handing everyone root passwords. Learn standard hardening practices enforced in enterprise security audits across banking, SaaS, and telecom environments.</p>
+            <ul class="curriculum-points">
+              <li>Users, groups, PAM/shadow aging, visudo least-privilege policies, and audit trails</li>
+              <li>POSIX octal permissions, umask, SUID/SGID, sticky bits, and POSIX ACLs (getfacl/setfacl)</li>
+              <li>SSH key-based authentication, disabling password/root logins, Match blocks, and fail2ban concepts</li>
+              <li>SELinux contexts/booleans (Enforcing vs. Permissive) and host firewalls (firewalld / ufw)</li>
+            </ul>
+            <div class="curriculum-outcome"><strong>Practical Outcome:</strong> Harden a fresh RHEL or Ubuntu server against brute-force and privilege-escalation risks.</div>
+          </div>
+        </details>
+
+        <details class="curriculum-item">
+          <summary>
+            <span class="curriculum-num">04</span>
+            <div class="curriculum-summary-text">
+              <h4>Linux Networking &amp; Package Lifecycle Management</h4>
+              <span>nmcli, NIC bonding, socket inspection, DNS resolvers, and safe patching windows</span>
+            </div>
+            <span class="curriculum-toggle-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="curriculum-body">
+            <p>Operate server network interfaces reliably and manage OS security updates without breaking production dependencies. Includes real-world troubleshooting for unreachable services and TLS certificate checks.</p>
+            <ul class="curriculum-points">
+              <li>Static IP/route configuration via NetworkManager (nmcli) and LACP/active-backup NIC bonding</li>
+              <li>Inspecting active sockets and PIDs via ss, checking DNS via dig, and testing endpoints with curl</li>
+              <li>Managing dnf/rpm and apt/dpkg repositories, kernel upgrades, and rollback planning</li>
+              <li>Chronyd/NTP clock synchronization—why time drift breaks Kerberos, TLS, and log correlation</li>
+            </ul>
+            <div class="curriculum-outcome"><strong>Practical Outcome:</strong> Verify multi-NIC server connectivity and execute repeatable monthly patch cycles.</div>
+          </div>
+        </details>
+
+        <details class="curriculum-item">
+          <summary>
+            <span class="curriculum-num">05</span>
+            <div class="curriculum-summary-text">
+              <h4>VMware vSphere / ESXi Architecture</h4>
+              <span>Type-1 hypervisors, vCenter inventory, vSwitches, VMkernel ports, and datastores</span>
+            </div>
+            <span class="curriculum-toggle-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="curriculum-body">
+            <p>Most enterprise data centers run virtualized clusters. Understand how bare-metal hypervisors abstract physical CPU, RAM, NICs, and shared storage—comparing VMware vSphere/ESXi alongside open-source KVM.</p>
+            <ul class="curriculum-points">
+              <li>Type-1 bare-metal (ESXi, KVM, Hyper-V) vs. Type-2 hosted hypervisors and CPU VT-x/AMD-V support</li>
+              <li>vCenter Server inventory: Datacenters, Clusters, Resource Pools, and host lockdown mode</li>
+              <li>Standard vs. Distributed vSwitches, Port Groups, VLAN tagging, and VMkernel traffic separation</li>
+              <li>VMFS vs. NFS datastores, storage multipathing, and thin vs. thick eager/lazy zeroed disks</li>
+            </ul>
+            <div class="curriculum-outcome"><strong>Practical Outcome:</strong> Design resilient host networking and shared storage layouts for production VM clusters.</div>
+          </div>
+        </details>
+
+        <details class="curriculum-item">
+          <summary>
+            <span class="curriculum-num">06</span>
+            <div class="curriculum-summary-text">
+              <h4>VM Lifecycle, vMotion, HA &amp; DRS Clustering</h4>
+              <span>Templates, snapshot hygiene, live migration, and host-failure survivability</span>
+            </div>
+            <span class="curriculum-toggle-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="curriculum-body">
+            <p>Go beyond clicking "New Virtual Machine." Learn how enterprises keep workloads running smoothly during hardware failures and host maintenance windows without unexpected downtime.</p>
+            <ul class="curriculum-points">
+              <li>Golden VM templates, customization specs, cloning, and why snapshots are not backups</li>
+              <li>vMotion live migration prerequisites (shared storage, compatible CPU EVC, VMkernel port)</li>
+              <li>vSphere High Availability (HA) admission control, datastore heartbeats, and host isolation response</li>
+              <li>Distributed Resource Scheduler (DRS) affinity/anti-affinity rules for HA app pairs</li>
+            </ul>
+            <div class="curriculum-outcome"><strong>Practical Outcome:</strong> Place ESXi hosts into maintenance safely and size HA failover capacity accurately.</div>
+          </div>
+        </details>
+
+        <details class="curriculum-item">
+          <summary>
+            <span class="curriculum-num">07</span>
+            <div class="curriculum-summary-text">
+              <h4>Performance Analysis &amp; Bottleneck Triage</h4>
+              <span>Load averages, iowait, OOM killer analysis, zombie processes, and SRE diagnostics</span>
+            </div>
+            <span class="curriculum-toggle-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="curriculum-body">
+            <p>When applications feel slow, teams often blame "the network" or "add more RAM." Learn to read Linux kernel telemetry objectively and pinpoint whether CPU, memory, disk latency, or application locks are the true culprit.</p>
+            <ul class="curriculum-points">
+              <li>Interpreting 1/5/15-minute load averages against core counts (nproc) and run-queue saturation</li>
+              <li>Memory anatomy: buffers/cache vs. active anon pages, swap thrashing, and OOM score kills in dmesg</li>
+              <li>Storage diagnostics with iostat -xz (%util, await, queue depth) and tracking open deleted files (lsof +L1)</li>
+              <li>Process states (R, S, D, Z), POSIX signals (SIGTERM vs. SIGKILL), and historical trends via sar</li>
+            </ul>
+            <div class="curriculum-outcome"><strong>Practical Outcome:</strong> Diagnose sluggish servers in under 5 minutes using standard built-in CLI tools.</div>
+          </div>
+        </details>
+
+        <details class="curriculum-item">
+          <summary>
+            <span class="curriculum-num">08</span>
+            <div class="curriculum-summary-text">
+              <h4>Enterprise Systems Operations, Backup &amp; Out-of-Band BMC</h4>
+              <span>3-2-1 backups, RTO/RPO drills, cron/timers, and Dell iDRAC / HPE iLO recovery</span>
+            </div>
+            <span class="curriculum-toggle-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="curriculum-body">
+            <p>Reliable operations depend on preparation before an outage strikes. Cover real data-center hygiene: verifiable backups, scheduled maintenance scripts, immutable recovery copies, and remote hardware rescue when the OS is completely unresponsive.</p>
+            <ul class="curriculum-points">
+              <li>Designing 3-2-1-1-0 backup policies (including immutable/air-gapped copies) aligned to RTO and RPO</li>
+              <li>Routine restore testing, runbook SOP documentation, and change-window checklists</li>
+              <li>Scheduling safe maintenance tasks via cron and systemd timers with proper output logging</li>
+              <li>Out-of-band BMC management (IPMI, Dell iDRAC, HPE iLO): KVM-over-IP, virtual ISO mount, hardware health</li>
+            </ul>
+            <div class="curriculum-outcome"><strong>Practical Outcome:</strong> Own day-two production server operations with documented DR readiness.</div>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- WEEKLY ROADMAP TABLE -->
+  <section class="section-alt" style="padding:5rem 0">
+    <div class="container">
+      <div class="section-header">
+        <div class="pill-badge">Structured 8-Week Roadmap</div>
+        <h2>Weekly Modules &amp; Practical Deliverables</h2>
+      </div>
+      <div class="tech-compare-table-wrapper">
+        <table class="tech-compare-table">
+          <thead>
+            <tr><th>Weeks</th><th>Module Focus</th><th>Practical Deliverable</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Weeks 1–2</strong></td><td>Linux Core, Storage &amp; systemd</td><td>Extend an LVM XFS volume live without downtime and deploy a monitored systemd service.</td></tr>
+            <tr><td><strong>Weeks 3–4</strong></td><td>Hardening, Networking &amp; Diagnostics</td><td>Lock down SSH, configure firewalld zones, and resolve 4 performance faults using vmstat/iostat/journalctl.</td></tr>
+            <tr><td><strong>Weeks 5–6</strong></td><td>VMware ESXi, vSwitches &amp; Clustering</td><td>Design multi-NIC ESXi networking, mount shared NFS storage, and validate VM snapshot &amp; HA failover rules.</td></tr>
+            <tr><td><strong>Weeks 7–8</strong></td><td>Backup/DR Drills &amp; Interview Prep</td><td>Execute a bare-metal recovery checklist, document SOP runbooks, and complete a mock SysAdmin interview.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLI REFERENCE PREVIEW -->
+  <section style="padding:5rem 0">
+    <div class="container">
+      <div class="section-header">
+        <div class="pill-badge">Practical Triage Workflow</div>
+        <h2>60-Second Linux Server Health Check</h2>
+        <p class="lead-text">A real production checklist practiced throughout the track—diagnosing load, memory, disk, inodes, and failed services.</p>
+      </div>
+      <div class="track-cli-box">
+<span class="cli-comment"># 1. Load average vs CPU cores &amp; recent kernel/OOM events</span>
+<span class="cli-cmd">$ uptime &amp;&amp; nproc &amp;&amp; dmesg -T | grep -iE "oom|killed|error" | tail -n 5</span>
+
+<span class="cli-comment"># 2. Disk capacity AND inode exhaustion (common "No space left" trap)</span>
+<span class="cli-cmd">$ df -hT &amp;&amp; df -i /var /tmp</span>
+
+<span class="cli-comment"># 3. Memory availability, swap pressure &amp; top RAM consumers</span>
+<span class="cli-cmd">$ free -m &amp;&amp; ps aux --sort=-%mem | head -n 6</span>
+
+<span class="cli-comment"># 4. Failed systemd units &amp; listening sockets</span>
+<span class="cli-cmd">$ systemctl --failed &amp;&amp; ss -tulnp</span>
+<span class="cli-ok"># Every command and output pattern is reviewed step-by-step inside Module 07.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOOLS & KNOWLEDGE CENTER -->
+  <section class="section-alt" style="padding:4.5rem 0">
+    <div class="container">
+      <div class="section-header">
+        <div class="pill-badge">Tools &amp; Reference Stack</div>
+        <h2>Platforms &amp; Related Reading</h2>
+      </div>
+      <div class="track-tool-grid">
+        <span class="track-tool-pill">RHEL / Rocky / Ubuntu</span>
+        <span class="track-tool-pill">systemd &amp; journalctl</span>
+        <span class="track-tool-pill">LVM &amp; RAID</span>
+        <span class="track-tool-pill">SSH &amp; SELinux</span>
+        <span class="track-tool-pill">VMware ESXi / vSphere</span>
+        <span class="track-tool-pill">KVM Virtualization</span>
+        <span class="track-tool-pill">NFS / iSCSI Storage</span>
+        <span class="track-tool-pill">IPMI / iDRAC / iLO</span>
+      </div>
+      <div class="courses-grid" style="margin-top:2.5rem">
+        <a href="https://www.alankritaminfotech.in/knowledge-center/it-infrastructure.html" class="glossary-article-card">
+          <div class="glossary-card-cat">INFRASTRUCTURE FOUNDATIONS</div>
+          <h4>Enterprise IT Infrastructure Architecture</h4>
+          <p>Compute, storage tiers, virtualization, and high-availability patterns for modern data centers.</p>
+          <span class="glossary-read-link">Read Guide →</span>
+        </a>
+        <a href="https://www.alankritaminfotech.in/knowledge-center/rto-vs-rpo.html" class="glossary-article-card">
+          <div class="glossary-card-cat">BACKUP &amp; DR</div>
+          <h4>RTO vs. RPO Explained</h4>
+          <p>How recovery time and recovery point objectives shape backup schedules and failover design.</p>
+          <span class="glossary-read-link">Read Guide →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERVIEW PREP & FAQ -->
+  <section style="padding:5rem 0">
+    <div class="container">
+      <div class="section-header">
+        <div class="pill-badge">Interview Readiness &amp; FAQ</div>
+        <h2>Sample Technical Interview Questions</h2>
+      </div>
+      <div class="track-accordion">
+        <details>
+          <summary>Why would a Linux server report "No space left on device" when df -h shows 30% free?</summary>
+          <p>Every file requires an inode entry to store metadata. Millions of tiny files (e.g., stuck mail queues, session files, or logs) can exhaust 100% of available inodes even when disk blocks remain free—verified using <code>df -i</code>.</p>
+        </details>
+        <details>
+          <summary>Why are VMware snapshots NOT a replacement for backups?</summary>
+          <p>Snapshots store delta changes relative to the parent disk on the same datastore. They do not protect against datastore corruption, host hardware loss, or ransomware, and long-lived snapshots degrade VM I/O performance during consolidation.</p>
+        </details>
+        <details>
+          <summary>What is the difference between soft links (symlinks) and hard links?</summary>
+          <p>A symlink points to a file path and breaks if the target is moved or deleted; it can cross filesystems. A hard link points directly to the same inode number on the same filesystem, so data persists until the last link is removed.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding:0 0 4rem">
+    <div class="container">
+      <div class="module-nav-strip">
+        <a href="/courses/networking-sdwan-security/" class="module-nav-btn">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+          <div><div class="nav-label">Previous Track</div><div class="nav-title">Track 01: Networking &amp; SD-WAN</div></div>
+        </a>
+        <a href="/courses/cloud-devops-automation/" class="module-nav-btn next">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          <div><div class="nav-label">Next Track</div><div class="nav-title">Track 03: Cloud, DevOps &amp; Automation →</div></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-banner" style="padding-top:0">
+    <div class="container">
+      <div class="cta-banner-inner">
+        <div class="pill-badge" style="margin:0 auto 1.5rem">Enrollment Open</div>
+        <h2>Build Production Linux &amp; Virtualization Skills</h2>
+        <p>Target roles: Linux System Administrator, Infrastructure Engineer, VMware Administrator, Systems Operations Analyst.</p>
+        <div class="cta-btn-group">
+          <a href="/enroll/?track=linux-sysops" class="btn btn-primary">Apply for Track 02 →</a>
+          <a href="/courses/" class="btn btn-secondary">Browse All Courses</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="/" class="brand-logo"><img src="/assets/logo_icon.png" alt="Logo" class="brand-logo-img"><div class="brand-text"><span class="brand-name">ALANKRITAM</span><span class="brand-tagline">TRAINING ACADEMY</span></div></a>
+        <p style="color:var(--text-secondary);margin-top:1rem;max-width:300px;font-size:0.88rem">Practical IT, cloud, security, and operations training cohorts with practitioner mentorship by Alankritam Infotech Pvt. Ltd.</p>
+      </div>
+      <div class="footer-links-col">
+        <h5>Academy</h5>
+        <ul><li><a href="/">Training Cohorts</a></li><li><a href="/mentor/">Lead Mentor</a></li><li><a href="/enroll/">Enroll in Cohort</a></li></ul>
+      </div>
+      <div class="footer-links-col">
+        <h5>Curriculum</h5>
+        <ul><li><a href="/courses/">All Courses &amp; Tracks</a></li><li><a href="/module-1.html">Module 1: System Architecture</a></li><li><a href="/module-2.html">Module 2: Networking</a></li><li><a href="/module-4.html">Module 4: Security &amp; AI</a></li></ul>
+      </div>
+      <div class="footer-links-col">
+        <h5>Enterprise</h5>
+        <ul><li><a href="https://www.alankritaminfotech.in/">Alankritam Enterprise ↗</a></li><li><a href="https://www.alankritaminfotech.in/products-licensing">Products &amp; Licensing</a></li><li><a href="https://www.alankritaminfotech.in/request-quote">Request a Quote / BOQ</a></li></ul>
+      </div>
+    </div>
+    <div class="container footer-bottom"><p>&copy; 2026 Alankritam Infotech Private Limited &bull; Alankritam Academy</p></div>
+  </footer>
+  <script src="/script.js?v=20261222"></script>
+</body>
+</html>
